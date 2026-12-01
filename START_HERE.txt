@@ -1,0 +1,3 @@
+MF v1.0.0
+Download the full MF-Windows-x64.zip from GitHub Releases. Extract all files and run MF.exe with fluent/ alongside it. Do not download only the EXE.
+See docs/GETTING_STARTED.md and docs/RELEASE.md.
