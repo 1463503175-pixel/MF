@@ -1,8 +1,9 @@
-name: Verify and normalize MF v1.0.0 distribution
+name: Audit and synchronize MF v1.0.0 original bytes
 on:
   push:
     paths:
       - '.github/workflows/sync-mf-v1.yml'
+      - '.github/sync_mf.py'
   workflow_dispatch:
 permissions:
   contents: write

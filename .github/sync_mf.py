@@ -42,7 +42,23 @@ manifest=json.loads(files["fluent/bundle_manifest.json"])
 listed={"fluent/"+r["path"]:r for r in manifest["files"]}
 assert len(listed)==len(manifest["files"]),"Duplicate manifest entries"
 bad=[p for p,r in listed.items() if p not in files or len(files[p])!=r["bytes"] or sha(files[p])!=r["sha256"]]
-assert not bad,"Release bundle manifest mismatches: "+str(bad[:20])
+newline_manifest=[]
+other_manifest=[]
+for p in bad:
+    if p not in files:
+        other_manifest.append({"path":p,"reason":"missing"})
+        continue
+    b=files[p];r=listed[p]
+    lf=b.replace(b"\r\n",b"\n")
+    variants=[lf,lf.replace(b"\n",b"\r\n")]
+    if any(len(v)==r["bytes"] and sha(v)==r["sha256"] for v in variants):
+        newline_manifest.append(p)
+    else:
+        other_manifest.append({"path":p,"actual_sha256":sha(b),"actual_bytes":len(b),"expected_sha256":r["sha256"],"expected_bytes":r["bytes"]})
+print(json.dumps({"original_manifest_entries":len(listed),"exact":len(listed)-len(bad),"newline_only":len(newline_manifest),"other_mismatches":other_manifest},ensure_ascii=False),flush=True)
+# Published ZIP is canonical. Preserve its original bytes and manifest; record
+# manifest mismatches as distinct evidence rather than silently repairing it.
+assert not any(x.get("reason")=="missing" for x in other_manifest),"Release missing listed runtime files"
 existing=listfiles("fluent")
 existing["MF.exe"]=(root/"MF.exe").read_bytes()
 runtime={p:b for p,b in files.items() if p=="MF.exe" or p.startswith("fluent/")}
@@ -85,7 +101,7 @@ source_files=listfiles("source")
 # Keep byte-level release manifest and separately identify source provenance.
 records=[{"path":p,"sha256":sha(b),"bytes":len(b)} for p,b in sorted(runtime.items())]
 src_records=[{"path":p,"sha256":sha(b),"bytes":len(b)} for p,b in sorted(source_files.items())]
-inv={"release":"v1.0.0","published_date":"2026-12-01","archive":{"name":"MF-Windows-x64.zip","size":asset.stat().st_size,"sha256":expected},"archive_root":str(prefix),"executable":{"path":"MF.exe","bytes":len(exe),"sha256":sha(exe),"machine":"x64","subsystem":subsystem},"bundle":{"python_version":manifest.get("python_version"),"distributions":manifest.get("distributions"),"manifest_entries":len(listed),"verified_entries":len(listed),"extra_files":sorted(set(runtime)-set(listed)-{"MF.exe","fluent/bundle_manifest.json"})},"release_files":records,"source_files":src_records,"source_provenance":"release ZIP" if source_in_zip else "existing source tree from upload commit 1128c20b720d772520f9fc07886a543b1598dd82; not asserted to reproduce released binary","extra_archive_files":other,"restored_changed":changed,"newline_only_restorations":normalized,"added":added,"removed_from_old_runtime":removed,"duplicate_root_artwork_removed":dups,"static_checks":{"zip_crc":"pass","archive_sha256":"pass","bundle_manifest":"pass","windows_gui_pe":"pass","project_python_ast":len(py_paths),"project_javascript_syntax":len(js_paths)},"scope":"No executable or project code executed. No Windows or ANSYS validation. Release/source build equivalence not certified."}
+inv={"release":"v1.0.0","published_date":"2026-12-01","archive":{"name":"MF-Windows-x64.zip","size":asset.stat().st_size,"sha256":expected},"archive_root":str(prefix),"executable":{"path":"MF.exe","bytes":len(exe),"sha256":sha(exe),"machine":"x64","subsystem":subsystem},"bundle":{"python_version":manifest.get("python_version"),"distributions":manifest.get("distributions"),"manifest_entries":len(listed),"verified_entries":len(listed)-len(bad),"newline_only_manifest_mismatches":newline_manifest,"other_manifest_mismatches":other_manifest,"extra_files":sorted(set(runtime)-set(listed)-{"MF.exe","fluent/bundle_manifest.json"})},"release_files":records,"source_files":src_records,"source_provenance":"release ZIP" if source_in_zip else "existing source tree from upload commit 1128c20b720d772520f9fc07886a543b1598dd82; not asserted to reproduce released binary","extra_archive_files":other,"restored_changed":changed,"newline_only_restorations":normalized,"added":added,"removed_from_old_runtime":removed,"duplicate_root_artwork_removed":dups,"static_checks":{"zip_crc":"pass","archive_sha256":"pass","bundle_manifest":"pass" if not bad else "mismatch_recorded","windows_gui_pe":"pass","project_python_ast":len(py_paths),"project_javascript_syntax":len(js_paths)},"scope":"No executable or project code executed. No Windows or ANSYS validation. Release/source build equivalence not certified."}
 txt("docs/release_inventory.json",json.dumps(inv,ensure_ascii=False,indent=2)+"\n")
 txt("SHA256SUMS.txt","".join(r["sha256"]+"  "+r["path"]+"\n" for r in records+src_records)+ "".join(r["sha256"]+"  "+p+"\n" for p,r in sorted(other.items())))
 txt("docs/RELEASE.md",f"""# MF v1.0.0 · Release verification
@@ -93,9 +109,9 @@ txt("docs/RELEASE.md",f"""# MF v1.0.0 · Release verification
 Published: 2026-12-01
 
 - [Original Windows package](https://github.com/1463503175-pixel/MF/releases/download/v1.0.0/MF-Windows-x64.zip)
-- ZIP SHA-256: \`{expected}\`
-- Original MF.exe SHA-256: \`{sha(exe)}\`
-- Bundled manifest: {len(listed)}/{len(listed)} entries verified against the original ZIP.
+- ZIP SHA-256: `{expected}`
+- Original MF.exe SHA-256: `{sha(exe)}`
+- Original bundled manifest: {len(listed)-len(bad)}/{len(listed)} exact matches; {len(newline_manifest)} newline-only mismatches; {len(other_manifest)} other mismatches. Original manifest retained unchanged; see inventory for details.
 - Restored repository files: {len(changed)} changed ({len(normalized)} newline-only), {len(added)} added, {len(removed)} removed from the previous runtime tree.
 - Project Python syntax: {len(py_paths)} files; JavaScript syntax: {len(js_paths)} files.
 - Source provenance: {inv["source_provenance"]}.
