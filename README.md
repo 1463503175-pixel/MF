@@ -1,35 +1,30 @@
 <div align="center">
 
+<br>
+
 <img src="source/assets/MF.png" width="96" alt="MF">
 
-<h1>MF · 网格与仿真工作台</h1>
+<h1>MF</h1>
 
-<p>连接 ANSYS Workbench，诊断网格质量，分析 Fluent 保存解。</p>
+<p><strong>网格与仿真工作台</strong></p>
 
-<a href="https://github.com/1463503175-pixel/MF/releases/tag/v1.0.0">下载 Windows 版 v1.0.0</a> · <a href="#快速开始">快速开始</a> · <a href="source/">查看源码</a> · <a href="https://github.com/1463503175-pixel/MF/issues">问题反馈</a>
+<p>在 ANSYS Workbench 中检查和细化网格，<br>从 Fluent 保存解中分析流量、压降和关键区域。</p>
 
-<p><sub>Windows x64 · ANSYS 2024 R2 · Fluent HDF5</sub></p>
+<a href="https://github.com/1463503175-pixel/MF/releases/download/v1.0.0/MF-Windows-x64.zip"><img alt="下载 Windows x64" src="https://img.shields.io/badge/Windows%20x64-下载%20v1.0.0-1468B3?style=for-the-badge&amp;logo=windows&amp;logoColor=white"></a>
+<a href="docs/GETTING_STARTED.md"><img alt="快速开始" src="https://img.shields.io/badge/快速开始-24292F?style=for-the-badge"></a>
+
+<p><a href="https://github.com/1463503175-pixel/MF/releases/tag/v1.0.0">版本发布</a> &nbsp;·&nbsp; <a href="source/">桌面源码</a> &nbsp;·&nbsp; <a href="fluent/">分析引擎</a></p>
+
+<sub>ANSYS 2024 R2 &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; Fluent HDF5</sub>
+
+<br><br>
 
 </div>
 
-## 功能
+## 网格质量与局部细化
 
-| 工作区 | 用途 |
-| --- | --- |
-| 局部细化 | 按命名组设置网格尺寸，审核后发布到 Meshing。 |
-| 质量诊断与分析 | 查看网格质量、标记异常单元、比较质量快照。 |
-| 仿真分析 | 读取 Fluent 保存解，生成分析报告，打开历史报告并比较结果。 |
+连接 Workbench 中的目标工程，读取 Meshing 质量指标，标记异常单元。按命名组设置局部尺寸，并用质量快照比较细化前后的变化。
 
-## 快速开始
+## Fluent 保存解分析
 
-1. 下载完整 ZIP 并解压，在解压后的目录中运行 `MF.exe`。保留相邻的 `fluent/` 目录。
-2. **网格诊断**：先打开 Workbench 中的目标工程，在 MF 中点击「连接 Workbench」，选择网格系统。
-3. **仿真分析**：在「仿真分析」中选择 Fluent H5 文件，点击「开始分析」。结果生成后可打开报告，或从「历史记录」查看。
-
-## 仓库结构
-
-| 路径 | 内容 |
-| --- | --- |
-| [`MF.exe`](MF.exe) | Windows 程序入口 |
-| [`source/`](source/) | 桌面程序源码、Workbench 桥接脚本和测试 |
-| [`fluent/`](fluent/) | Fluent 分析引擎、报告模板和随附运行环境 |
+从 H5 文件生成交互报告，查看流量分配、挡板孔位和压力分布。通过历史记录重开报告，并排比较不同工况的结果。
