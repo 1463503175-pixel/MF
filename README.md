@@ -6,7 +6,7 @@
 
 <p>连接 ANSYS Workbench，诊断网格质量，分析 Fluent 保存解。</p>
 
-<a href="https://github.com/1463503175-pixel/MF/archive/refs/heads/main.zip">下载完整 Windows 包</a> · <a href="#快速开始">快速开始</a> · <a href="source/">查看源码</a> · <a href="https://github.com/1463503175-pixel/MF/issues">问题反馈</a>
+<a href="https://github.com/1463503175-pixel/MF/releases/tag/v1.0.0">下载 Windows 版 v1.0.0</a> · <a href="#快速开始">快速开始</a> · <a href="source/">查看源码</a> · <a href="https://github.com/1463503175-pixel/MF/issues">问题反馈</a>
 
 <p><sub>Windows x64 · ANSYS 2024 R2 · Fluent HDF5</sub></p>
 
