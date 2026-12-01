@@ -46,3 +46,11 @@ fluent/
 源码为本次上传的独立源码目录，未经发布 EXE 可重建性认证。原有构建脚本沿用 AutoMesh 文件名；如需开发构建，应明确指定 MF.exe 的输出名称，不覆盖官方发布文件。
 
 本轮仅做发布包同步及静态核验，没有运行 ANSYS 或修改任何仿真工程。
+
+---
+
+## MF Engineering Suite
+
+[AutoMesh · 网格诊断](https://github.com/1463503175-pixel/AutoMesh) · [AutoFluent · 流场分析](https://github.com/1463503175-pixel/AutoFluent) · [MF · 一体化工作台](https://github.com/1463503175-pixel/MF)
+
+三个产品独立发布，版本号、安装包和运行依赖不可混用。
