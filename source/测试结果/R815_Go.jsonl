@@ -1,0 +1,1047 @@
+{"Time":"2026-11-30T13:55:38.5259273+08:00","Action":"start","Package":"automesh2024r2"}
+{"Time":"2026-11-30T13:55:39.1609859+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAnalysisNativeDistributionButtonNoOverlap"}
+{"Time":"2026-11-30T13:55:39.1609859+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisNativeDistributionButtonNoOverlap","Output":"=== RUN   TestAnalysisNativeDistributionButtonNoOverlap\n"}
+{"Time":"2026-11-30T13:55:39.1609859+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisNativeDistributionButtonNoOverlap","Output":"--- PASS: TestAnalysisNativeDistributionButtonNoOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1609859+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAnalysisNativeDistributionButtonNoOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap","Output":"=== RUN   TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap","Output":"--- PASS: TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAnalysisCenterNativeReportAndScrollableRegionsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityAnalysisCompleteReportAndEscape"}
+{"Time":"2026-11-30T13:55:39.1614979+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisCompleteReportAndEscape","Output":"=== RUN   TestQualityAnalysisCompleteReportAndEscape\n"}
+{"Time":"2026-11-30T13:55:39.181395+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisCompleteReportAndEscape","Output":"--- PASS: TestQualityAnalysisCompleteReportAndEscape (0.02s)\n"}
+{"Time":"2026-11-30T13:55:39.181395+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityAnalysisCompleteReportAndEscape","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:39.181395+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityAnalysisUnverifiedComparisonAndMissingDistribution"}
+{"Time":"2026-11-30T13:55:39.181395+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisUnverifiedComparisonAndMissingDistribution","Output":"=== RUN   TestQualityAnalysisUnverifiedComparisonAndMissingDistribution\n"}
+{"Time":"2026-11-30T13:55:39.181927+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisUnverifiedComparisonAndMissingDistribution","Output":"--- PASS: TestQualityAnalysisUnverifiedComparisonAndMissingDistribution (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.181927+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityAnalysisUnverifiedComparisonAndMissingDistribution","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.181927+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityAnalysisExportReadOnlyAndCollisionSafe"}
+{"Time":"2026-11-30T13:55:39.181927+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisExportReadOnlyAndCollisionSafe","Output":"=== RUN   TestQualityAnalysisExportReadOnlyAndCollisionSafe\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityAnalysisExportReadOnlyAndCollisionSafe","Output":"--- PASS: TestQualityAnalysisExportReadOnlyAndCollisionSafe (0.02s)\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityAnalysisExportReadOnlyAndCollisionSafe","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityTrendAndRegionPreventInvalidClaims"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityTrendAndRegionPreventInvalidClaims","Output":"=== RUN   TestQualityTrendAndRegionPreventInvalidClaims\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityTrendAndRegionPreventInvalidClaims","Output":"--- PASS: TestQualityTrendAndRegionPreventInvalidClaims (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityTrendAndRegionPreventInvalidClaims","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityReportReferenceNumbersWithoutVerifiedGeometry"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityReportReferenceNumbersWithoutVerifiedGeometry","Output":"=== RUN   TestQualityReportReferenceNumbersWithoutVerifiedGeometry\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityReportReferenceNumbersWithoutVerifiedGeometry","Output":"--- PASS: TestQualityReportReferenceNumbersWithoutVerifiedGeometry (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityReportReferenceNumbersWithoutVerifiedGeometry","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"run","Package":"automesh2024r2","Test":"TestStartupAutomaticallyConnects"}
+{"Time":"2026-11-30T13:55:39.1973367+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupAutomaticallyConnects","Output":"=== RUN   TestStartupAutomaticallyConnects\n"}
+{"Time":"2026-11-30T13:55:39.1980346+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupAutomaticallyConnects","Output":"--- PASS: TestStartupAutomaticallyConnects (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestStartupAutomaticallyConnects","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityMeanReceiptIsNotInferred"}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanReceiptIsNotInferred","Output":"=== RUN   TestElementQualityMeanReceiptIsNotInferred\n"}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanReceiptIsNotInferred","Output":"--- PASS: TestElementQualityMeanReceiptIsNotInferred (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityMeanReceiptIsNotInferred","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityMeanReportReplacesCFDJudgmentCard"}
+{"Time":"2026-11-30T13:55:39.1985476+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanReportReplacesCFDJudgmentCard","Output":"=== RUN   TestElementQualityMeanReportReplacesCFDJudgmentCard\n"}
+{"Time":"2026-11-30T13:55:39.2117463+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanReportReplacesCFDJudgmentCard","Output":"--- PASS: TestElementQualityMeanReportReplacesCFDJudgmentCard (0.01s)\n"}
+{"Time":"2026-11-30T13:55:39.2117463+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityMeanReportReplacesCFDJudgmentCard","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:39.2117463+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityMeanTrendComparisonAndSourceProtection"}
+{"Time":"2026-11-30T13:55:39.2117463+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanTrendComparisonAndSourceProtection","Output":"=== RUN   TestElementQualityMeanTrendComparisonAndSourceProtection\n"}
+{"Time":"2026-11-30T13:55:39.2124695+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanTrendComparisonAndSourceProtection","Output":"--- PASS: TestElementQualityMeanTrendComparisonAndSourceProtection (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2124695+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityMeanTrendComparisonAndSourceProtection","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2124695+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityMeanCSVColumnAlignment"}
+{"Time":"2026-11-30T13:55:39.2124695+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanCSVColumnAlignment","Output":"=== RUN   TestElementQualityMeanCSVColumnAlignment\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMeanCSVColumnAlignment","Output":"--- PASS: TestElementQualityMeanCSVColumnAlignment (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityMeanCSVColumnAlignment","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewBulkGroupsUseVerifiedSkew"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkGroupsUseVerifiedSkew","Output":"=== RUN   TestReviewBulkGroupsUseVerifiedSkew\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkGroupsUseVerifiedSkew","Output":"--- PASS: TestReviewBulkGroupsUseVerifiedSkew (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewBulkGroupsUseVerifiedSkew","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget","Output":"=== RUN   TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget","Output":"--- PASS: TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewBulkSkipsPublishedHistoricalNearDuplicateAndBudget","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewBulkNeverPublishesOrInventsRisk"}
+{"Time":"2026-11-30T13:55:39.2131531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkNeverPublishesOrInventsRisk","Output":"=== RUN   TestReviewBulkNeverPublishesOrInventsRisk\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkNeverPublishesOrInventsRisk","Output":"--- PASS: TestReviewBulkNeverPublishesOrInventsRisk (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewBulkNeverPublishesOrInventsRisk","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewPublishGateExplainsEveryBlockingCondition"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewPublishGateExplainsEveryBlockingCondition","Output":"=== RUN   TestReviewPublishGateExplainsEveryBlockingCondition\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewPublishGateExplainsEveryBlockingCondition","Output":"--- PASS: TestReviewPublishGateExplainsEveryBlockingCondition (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewPublishGateExplainsEveryBlockingCondition","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNoGeometryGuessing"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoGeometryGuessing","Output":"=== RUN   TestNoGeometryGuessing\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoGeometryGuessing","Output":"--- PASS: TestNoGeometryGuessing (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNoGeometryGuessing","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"run","Package":"automesh2024r2","Test":"TestOverwriteAndTaskGuard"}
+{"Time":"2026-11-30T13:55:39.2138083+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOverwriteAndTaskGuard","Output":"=== RUN   TestOverwriteAndTaskGuard\n"}
+{"Time":"2026-11-30T13:55:39.2703442+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOverwriteAndTaskGuard","Output":"--- PASS: TestOverwriteAndTaskGuard (0.06s)\n"}
+{"Time":"2026-11-30T13:55:39.2703442+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestOverwriteAndTaskGuard","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:39.2703442+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEmbeddedRunner"}
+{"Time":"2026-11-30T13:55:39.2703442+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEmbeddedRunner","Output":"=== RUN   TestEmbeddedRunner\n"}
+{"Time":"2026-11-30T13:55:39.3010617+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEmbeddedRunner","Output":"--- PASS: TestEmbeddedRunner (0.03s)\n"}
+{"Time":"2026-11-30T13:55:39.3010617+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEmbeddedRunner","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:39.3010617+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRunnerDoesNotAssignHostGlobals"}
+{"Time":"2026-11-30T13:55:39.3010617+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRunnerDoesNotAssignHostGlobals","Output":"=== RUN   TestRunnerDoesNotAssignHostGlobals\n"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRunnerDoesNotAssignHostGlobals","Output":"--- PASS: TestRunnerDoesNotAssignHostGlobals (0.01s)\n"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRunnerDoesNotAssignHostGlobals","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDuplicatedFace"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDuplicatedFace","Output":"=== RUN   TestDuplicatedFace\n"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDuplicatedFace","Output":"--- PASS: TestDuplicatedFace (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDuplicatedFace","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAutoRequiresPinnedGeometry"}
+{"Time":"2026-11-30T13:55:39.310739+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoRequiresPinnedGeometry","Output":"=== RUN   TestAutoRequiresPinnedGeometry\n"}
+{"Time":"2026-11-30T13:55:39.3508296+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoRequiresPinnedGeometry","Output":"--- PASS: TestAutoRequiresPinnedGeometry (0.04s)\n"}
+{"Time":"2026-11-30T13:55:39.3508296+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAutoRequiresPinnedGeometry","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:39.3508296+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAutoRefusesOverwrite"}
+{"Time":"2026-11-30T13:55:39.3508296+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoRefusesOverwrite","Output":"=== RUN   TestAutoRefusesOverwrite\n"}
+{"Time":"2026-11-30T13:55:39.39008+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoRefusesOverwrite","Output":"--- PASS: TestAutoRefusesOverwrite (0.04s)\n"}
+{"Time":"2026-11-30T13:55:39.39008+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAutoRefusesOverwrite","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:39.39008+08:00","Action":"run","Package":"automesh2024r2","Test":"TestOnePassSubmission"}
+{"Time":"2026-11-30T13:55:39.39008+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOnePassSubmission","Output":"=== RUN   TestOnePassSubmission\n"}
+{"Time":"2026-11-30T13:55:39.4396188+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOnePassSubmission","Output":"--- PASS: TestOnePassSubmission (0.05s)\n"}
+{"Time":"2026-11-30T13:55:39.4396188+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestOnePassSubmission","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:39.4396188+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWaitResultDoesNotAcceptStaleOrIncomplete"}
+{"Time":"2026-11-30T13:55:39.4396188+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWaitResultDoesNotAcceptStaleOrIncomplete","Output":"=== RUN   TestWaitResultDoesNotAcceptStaleOrIncomplete\n"}
+{"Time":"2026-11-30T13:55:39.5044216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWaitResultDoesNotAcceptStaleOrIncomplete","Output":"--- PASS: TestWaitResultDoesNotAcceptStaleOrIncomplete (0.06s)\n"}
+{"Time":"2026-11-30T13:55:39.5044216+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWaitResultDoesNotAcceptStaleOrIncomplete","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:39.5044216+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWaitResultNeverAcceptsOldResult"}
+{"Time":"2026-11-30T13:55:39.5044216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWaitResultNeverAcceptsOldResult","Output":"=== RUN   TestWaitResultNeverAcceptsOldResult\n"}
+{"Time":"2026-11-30T13:55:39.5460907+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWaitResultNeverAcceptsOldResult","Output":"--- PASS: TestWaitResultNeverAcceptsOldResult (0.04s)\n"}
+{"Time":"2026-11-30T13:55:39.5460907+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWaitResultNeverAcceptsOldResult","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:39.5460907+08:00","Action":"run","Package":"automesh2024r2","Test":"TestPreferAsciiSharedWorkspace"}
+{"Time":"2026-11-30T13:55:39.5460907+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPreferAsciiSharedWorkspace","Output":"=== RUN   TestPreferAsciiSharedWorkspace\n"}
+{"Time":"2026-11-30T13:55:39.5497432+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPreferAsciiSharedWorkspace","Output":"--- PASS: TestPreferAsciiSharedWorkspace (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.5497432+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestPreferAsciiSharedWorkspace","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.5497432+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLeasePreventsOverwritingLiveTask"}
+{"Time":"2026-11-30T13:55:39.5497432+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLeasePreventsOverwritingLiveTask","Output":"=== RUN   TestLeasePreventsOverwritingLiveTask\n"}
+{"Time":"2026-11-30T13:55:39.6113788+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLeasePreventsOverwritingLiveTask","Output":"--- PASS: TestLeasePreventsOverwritingLiveTask (0.06s)\n"}
+{"Time":"2026-11-30T13:55:39.6113788+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLeasePreventsOverwritingLiveTask","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:39.6113788+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLeaseNeverFreesOnUnrelatedOrInProgressResult"}
+{"Time":"2026-11-30T13:55:39.6113788+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLeaseNeverFreesOnUnrelatedOrInProgressResult","Output":"=== RUN   TestLeaseNeverFreesOnUnrelatedOrInProgressResult\n"}
+{"Time":"2026-11-30T13:55:39.6700134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLeaseNeverFreesOnUnrelatedOrInProgressResult","Output":"--- PASS: TestLeaseNeverFreesOnUnrelatedOrInProgressResult (0.06s)\n"}
+{"Time":"2026-11-30T13:55:39.6700134+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLeaseNeverFreesOnUnrelatedOrInProgressResult","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:39.6700134+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAbandonedTaskRequiresExplicitApprovalAndArchives"}
+{"Time":"2026-11-30T13:55:39.6700134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAbandonedTaskRequiresExplicitApprovalAndArchives","Output":"=== RUN   TestAbandonedTaskRequiresExplicitApprovalAndArchives\n"}
+{"Time":"2026-11-30T13:55:39.7242283+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAbandonedTaskRequiresExplicitApprovalAndArchives","Output":"--- PASS: TestAbandonedTaskRequiresExplicitApprovalAndArchives (0.05s)\n"}
+{"Time":"2026-11-30T13:55:39.7242283+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAbandonedTaskRequiresExplicitApprovalAndArchives","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:39.7242283+08:00","Action":"run","Package":"automesh2024r2","Test":"TestExportRequiresExplicitQualityAcknowledgement"}
+{"Time":"2026-11-30T13:55:39.7242283+08:00","Action":"output","Package":"automesh2024r2","Test":"TestExportRequiresExplicitQualityAcknowledgement","Output":"=== RUN   TestExportRequiresExplicitQualityAcknowledgement\n"}
+{"Time":"2026-11-30T13:55:39.7741105+08:00","Action":"output","Package":"automesh2024r2","Test":"TestExportRequiresExplicitQualityAcknowledgement","Output":"--- PASS: TestExportRequiresExplicitQualityAcknowledgement (0.05s)\n"}
+{"Time":"2026-11-30T13:55:39.7741105+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestExportRequiresExplicitQualityAcknowledgement","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:39.7741105+08:00","Action":"run","Package":"automesh2024r2","Test":"TestPublishNamesPhaseAndExplicitMeshedSizingConsent"}
+{"Time":"2026-11-30T13:55:39.7741105+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPublishNamesPhaseAndExplicitMeshedSizingConsent","Output":"=== RUN   TestPublishNamesPhaseAndExplicitMeshedSizingConsent\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPublishNamesPhaseAndExplicitMeshedSizingConsent","Output":"--- PASS: TestPublishNamesPhaseAndExplicitMeshedSizingConsent (0.05s)\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestPublishNamesPhaseAndExplicitMeshedSizingConsent","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"run","Package":"automesh2024r2","Test":"TestACTErrorFriendlyForExistingMesh"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestACTErrorFriendlyForExistingMesh","Output":"=== RUN   TestACTErrorFriendlyForExistingMesh\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestACTErrorFriendlyForExistingMesh","Output":"--- PASS: TestACTErrorFriendlyForExistingMesh (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestACTErrorFriendlyForExistingMesh","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"run","Package":"automesh2024r2","Test":"TestProgressEventNeverInventsGenerateMeshPercent"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestProgressEventNeverInventsGenerateMeshPercent","Output":"=== RUN   TestProgressEventNeverInventsGenerateMeshPercent\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestProgressEventNeverInventsGenerateMeshPercent","Output":"--- PASS: TestProgressEventNeverInventsGenerateMeshPercent (0.00s)\n"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestProgressEventNeverInventsGenerateMeshPercent","Elapsed":0}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap"}
+{"Time":"2026-11-30T13:55:39.8243456+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap","Output":"=== RUN   TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap\n"}
+{"Time":"2026-11-30T13:55:39.8771851+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap","Output":"--- PASS: TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap (0.05s)\n"}
+{"Time":"2026-11-30T13:55:39.8776942+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSubmitExistingNamedSizingUsesExactExplicitNameSizeMap","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:39.8776942+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted"}
+{"Time":"2026-11-30T13:55:39.8776942+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted","Output":"=== RUN   TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted\n"}
+{"Time":"2026-11-30T13:55:39.9646889+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted","Output":"--- PASS: TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted (0.09s)\n"}
+{"Time":"2026-11-30T13:55:39.9646889+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNewReadOnlyQualityAndChineseOperationsCanBeSubmitted","Elapsed":0.09}
+{"Time":"2026-11-30T13:55:39.9646889+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSubmitForSystemPersistsMeshIdentity"}
+{"Time":"2026-11-30T13:55:39.9646889+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitForSystemPersistsMeshIdentity","Output":"=== RUN   TestSubmitForSystemPersistsMeshIdentity\n"}
+{"Time":"2026-11-30T13:55:40.0123343+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitForSystemPersistsMeshIdentity","Output":"--- PASS: TestSubmitForSystemPersistsMeshIdentity (0.05s)\n"}
+{"Time":"2026-11-30T13:55:40.0123343+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSubmitForSystemPersistsMeshIdentity","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:40.0123343+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCrashWatchUnknownProcessDoesNotPretendCrash"}
+{"Time":"2026-11-30T13:55:40.0123343+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCrashWatchUnknownProcessDoesNotPretendCrash","Output":"=== RUN   TestCrashWatchUnknownProcessDoesNotPretendCrash\n"}
+{"Time":"2026-11-30T13:55:40.0241064+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCrashWatchUnknownProcessDoesNotPretendCrash","Output":"--- PASS: TestCrashWatchUnknownProcessDoesNotPretendCrash (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.0241064+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCrashWatchUnknownProcessDoesNotPretendCrash","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.0241064+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCrashWatchOldLeasePreserved"}
+{"Time":"2026-11-30T13:55:40.0241064+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCrashWatchOldLeasePreserved","Output":"=== RUN   TestCrashWatchOldLeasePreserved\n"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCrashWatchOldLeasePreserved","Output":"--- PASS: TestCrashWatchOldLeasePreserved (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCrashWatchOldLeasePreserved","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFinalGlobalAuditNeverSubstitutesReference"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalGlobalAuditNeverSubstitutesReference","Output":"=== RUN   TestFinalGlobalAuditNeverSubstitutesReference\n"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalGlobalAuditNeverSubstitutesReference","Output":"--- PASS: TestFinalGlobalAuditNeverSubstitutesReference (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFinalGlobalAuditNeverSubstitutesReference","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation"}
+{"Time":"2026-11-30T13:55:40.0347538+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation","Output":"=== RUN   TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation\n"}
+{"Time":"2026-11-30T13:55:40.0662745+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation","Output":"--- PASS: TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation (0.03s)\n"}
+{"Time":"2026-11-30T13:55:40.0662745+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFinalTaskStatusReadOnlyIdentityAndNoLeaseMutation","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:40.0662745+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFinalVerifiedUpgradeBridgeAndWorker"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalVerifiedUpgradeBridgeAndWorker","Output":"=== RUN   TestFinalVerifiedUpgradeBridgeAndWorker\n"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalVerifiedUpgradeBridgeAndWorker","Output":"--- PASS: TestFinalVerifiedUpgradeBridgeAndWorker (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFinalVerifiedUpgradeBridgeAndWorker","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth","Output":"=== RUN   TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth\n"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth","Output":"--- PASS: TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFinalReportsAndFineActionsHaveNoOverlapAtMinWidth","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEightMMDisabledSurvivesRestartAndRescan"}
+{"Time":"2026-11-30T13:55:40.0667945+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEightMMDisabledSurvivesRestartAndRescan","Output":"=== RUN   TestEightMMDisabledSurvivesRestartAndRescan\n"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEightMMDisabledSurvivesRestartAndRescan","Output":"--- PASS: TestEightMMDisabledSurvivesRestartAndRescan (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEightMMDisabledSurvivesRestartAndRescan","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"run","Package":"automesh2024r2","Test":"TestPersistRenamedExactUniqueScopeOnly"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPersistRenamedExactUniqueScopeOnly","Output":"=== RUN   TestPersistRenamedExactUniqueScopeOnly\n"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPersistRenamedExactUniqueScopeOnly","Output":"--- PASS: TestPersistRenamedExactUniqueScopeOnly (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestPersistRenamedExactUniqueScopeOnly","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNoReuseChangedScopeOrDifferentGeometry"}
+{"Time":"2026-11-30T13:55:40.0772134+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoReuseChangedScopeOrDifferentGeometry","Output":"=== RUN   TestNoReuseChangedScopeOrDifferentGeometry\n"}
+{"Time":"2026-11-30T13:55:40.0906881+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoReuseChangedScopeOrDifferentGeometry","Output":"--- PASS: TestNoReuseChangedScopeOrDifferentGeometry (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.0906881+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNoReuseChangedScopeOrDifferentGeometry","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.0906881+08:00","Action":"run","Package":"automesh2024r2","Test":"TestMultipleProjectsPersistAndKeepBackup"}
+{"Time":"2026-11-30T13:55:40.0906881+08:00","Action":"output","Package":"automesh2024r2","Test":"TestMultipleProjectsPersistAndKeepBackup","Output":"=== RUN   TestMultipleProjectsPersistAndKeepBackup\n"}
+{"Time":"2026-11-30T13:55:40.1163834+08:00","Action":"output","Package":"automesh2024r2","Test":"TestMultipleProjectsPersistAndKeepBackup","Output":"--- PASS: TestMultipleProjectsPersistAndKeepBackup (0.03s)\n"}
+{"Time":"2026-11-30T13:55:40.1163834+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestMultipleProjectsPersistAndKeepBackup","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:40.1163834+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCorruptFileNeverOverwritten"}
+{"Time":"2026-11-30T13:55:40.1163834+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCorruptFileNeverOverwritten","Output":"=== RUN   TestCorruptFileNeverOverwritten\n"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCorruptFileNeverOverwritten","Output":"--- PASS: TestCorruptFileNeverOverwritten (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCorruptFileNeverOverwritten","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRejectNanAndInf"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRejectNanAndInf","Output":"=== RUN   TestRejectNanAndInf\n"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRejectNanAndInf","Output":"--- PASS: TestRejectNanAndInf (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRejectNanAndInf","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"run","Package":"automesh2024r2","Test":"TestConnectionInitializationButtonsHaveNoOverlap"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"output","Package":"automesh2024r2","Test":"TestConnectionInitializationButtonsHaveNoOverlap","Output":"=== RUN   TestConnectionInitializationButtonsHaveNoOverlap\n"}
+{"Time":"2026-11-30T13:55:40.1255734+08:00","Action":"output","Package":"automesh2024r2","Test":"TestConnectionInitializationButtonsHaveNoOverlap","Output":"--- PASS: TestConnectionInitializationButtonsHaveNoOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.1260869+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestConnectionInitializationButtonsHaveNoOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.1260869+08:00","Action":"run","Package":"automesh2024r2","Test":"TestInstallPreflightCannotPartiallyReplaceWorker"}
+{"Time":"2026-11-30T13:55:40.1260869+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallPreflightCannotPartiallyReplaceWorker","Output":"=== RUN   TestInstallPreflightCannotPartiallyReplaceWorker\n"}
+{"Time":"2026-11-30T13:55:40.1387659+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallPreflightCannotPartiallyReplaceWorker","Output":"--- PASS: TestInstallPreflightCannotPartiallyReplaceWorker (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.1387659+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestInstallPreflightCannotPartiallyReplaceWorker","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.1387659+08:00","Action":"run","Package":"automesh2024r2","Test":"TestInstallRefusesUnknownLeaseBeforeWriting"}
+{"Time":"2026-11-30T13:55:40.1387659+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallRefusesUnknownLeaseBeforeWriting","Output":"=== RUN   TestInstallRefusesUnknownLeaseBeforeWriting\n"}
+{"Time":"2026-11-30T13:55:40.1478732+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallRefusesUnknownLeaseBeforeWriting","Output":"--- PASS: TestInstallRefusesUnknownLeaseBeforeWriting (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.1478732+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestInstallRefusesUnknownLeaseBeforeWriting","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.1483828+08:00","Action":"run","Package":"automesh2024r2","Test":"TestInstallIdempotentAndOnlyClearsProvenTerminalLease"}
+{"Time":"2026-11-30T13:55:40.1483828+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallIdempotentAndOnlyClearsProvenTerminalLease","Output":"=== RUN   TestInstallIdempotentAndOnlyClearsProvenTerminalLease\n"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInstallIdempotentAndOnlyClearsProvenTerminalLease","Output":"--- PASS: TestInstallIdempotentAndOnlyClearsProvenTerminalLease (0.04s)\n"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestInstallIdempotentAndOnlyClearsProvenTerminalLease","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLargeWarningBatchReceiptValidation"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLargeWarningBatchReceiptValidation","Output":"=== RUN   TestLargeWarningBatchReceiptValidation\n"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLargeWarningBatchReceiptValidation","Output":"--- PASS: TestLargeWarningBatchReceiptValidation (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLargeWarningBatchReceiptValidation","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR81KnownReleaseMigratesWithoutDeletingData"}
+{"Time":"2026-11-30T13:55:40.1882726+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR81KnownReleaseMigratesWithoutDeletingData","Output":"=== RUN   TestR81KnownReleaseMigratesWithoutDeletingData\n"}
+{"Time":"2026-11-30T13:55:40.2253432+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR81KnownReleaseMigratesWithoutDeletingData","Output":"--- PASS: TestR81KnownReleaseMigratesWithoutDeletingData (0.04s)\n"}
+{"Time":"2026-11-30T13:55:40.2253432+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR81KnownReleaseMigratesWithoutDeletingData","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:40.2253432+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes"}
+{"Time":"2026-11-30T13:55:40.2253432+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes","Output":"=== RUN   TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes\n"}
+{"Time":"2026-11-30T13:55:40.2761553+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes","Output":"--- PASS: TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes (0.05s)\n"}
+{"Time":"2026-11-30T13:55:40.2761553+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReceiptAuthorizesOnlyExactPreviouslyInstalledBytes","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:40.2761553+08:00","Action":"run","Package":"automesh2024r2","Test":"TestOwnedPreviousVersionAndBackupArePreserved"}
+{"Time":"2026-11-30T13:55:40.2761553+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOwnedPreviousVersionAndBackupArePreserved","Output":"=== RUN   TestOwnedPreviousVersionAndBackupArePreserved\n"}
+{"Time":"2026-11-30T13:55:40.3505962+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOwnedPreviousVersionAndBackupArePreserved","Output":"--- PASS: TestOwnedPreviousVersionAndBackupArePreserved (0.07s)\n"}
+{"Time":"2026-11-30T13:55:40.3505962+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestOwnedPreviousVersionAndBackupArePreserved","Elapsed":0.07}
+{"Time":"2026-11-30T13:55:40.3505962+08:00","Action":"run","Package":"automesh2024r2","Test":"TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything"}
+{"Time":"2026-11-30T13:55:40.3505962+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything","Output":"=== RUN   TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything\n"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything","Output":"--- PASS: TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything (0.05s)\n"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestUnconfirmedLeaseBlocksManagedUpgradeWithoutChangingAnything","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"run","Package":"automesh2024r2","Test":"TestUpgradeFromActualPreviousRCArchive"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUpgradeFromActualPreviousRCArchive","Output":"=== RUN   TestUpgradeFromActualPreviousRCArchive\n"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUpgradeFromActualPreviousRCArchive","Output":"    managed_assets_upgrade_test.go:152: prior release ZIP not supplied\n"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUpgradeFromActualPreviousRCArchive","Output":"--- SKIP: TestUpgradeFromActualPreviousRCArchive (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"skip","Package":"automesh2024r2","Test":"TestUpgradeFromActualPreviousRCArchive","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"run","Package":"automesh2024r2","Test":"TestVerifiedManifestUsesProjectAndGeometryNotNameAlone"}
+{"Time":"2026-11-30T13:55:40.4051144+08:00","Action":"output","Package":"automesh2024r2","Test":"TestVerifiedManifestUsesProjectAndGeometryNotNameAlone","Output":"=== RUN   TestVerifiedManifestUsesProjectAndGeometryNotNameAlone\n"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"output","Package":"automesh2024r2","Test":"TestVerifiedManifestUsesProjectAndGeometryNotNameAlone","Output":"--- PASS: TestVerifiedManifestUsesProjectAndGeometryNotNameAlone (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestVerifiedManifestUsesProjectAndGeometryNotNameAlone","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReportQualityAdviceIsNotFaked"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReportQualityAdviceIsNotFaked","Output":"=== RUN   TestReportQualityAdviceIsNotFaked\n"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReportQualityAdviceIsNotFaked","Output":"--- PASS: TestReportQualityAdviceIsNotFaked (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReportQualityAdviceIsNotFaked","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"run","Package":"automesh2024r2","Test":"TestOnlyNativeManagedControlsUnlockEmptyRepublish"}
+{"Time":"2026-11-30T13:55:40.4191321+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOnlyNativeManagedControlsUnlockEmptyRepublish","Output":"=== RUN   TestOnlyNativeManagedControlsUnlockEmptyRepublish\n"}
+{"Time":"2026-11-30T13:55:40.4458637+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOnlyNativeManagedControlsUnlockEmptyRepublish","Output":"--- PASS: TestOnlyNativeManagedControlsUnlockEmptyRepublish (0.03s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestOnlyNativeManagedControlsUnlockEmptyRepublish","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestMeshingProcessProbeRequestsSynchronize"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestMeshingProcessProbeRequestsSynchronize","Output":"=== RUN   TestMeshingProcessProbeRequestsSynchronize\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestMeshingProcessProbeRequestsSynchronize","Output":"--- PASS: TestMeshingProcessProbeRequestsSynchronize (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestMeshingProcessProbeRequestsSynchronize","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNamedBoundaryRecommendationAndCoverage"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNamedBoundaryRecommendationAndCoverage","Output":"=== RUN   TestNamedBoundaryRecommendationAndCoverage\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNamedBoundaryRecommendationAndCoverage","Output":"--- PASS: TestNamedBoundaryRecommendationAndCoverage (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNamedBoundaryRecommendationAndCoverage","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestBoundaryExistingSizeReadbackDoesNotInferFromArea"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBoundaryExistingSizeReadbackDoesNotInferFromArea","Output":"=== RUN   TestBoundaryExistingSizeReadbackDoesNotInferFromArea\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBoundaryExistingSizeReadbackDoesNotInferFromArea","Output":"--- PASS: TestBoundaryExistingSizeReadbackDoesNotInferFromArea (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestBoundaryExistingSizeReadbackDoesNotInferFromArea","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestInletOutletSeparatedFromAutomaticSizeBuckets"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInletOutletSeparatedFromAutomaticSizeBuckets","Output":"=== RUN   TestInletOutletSeparatedFromAutomaticSizeBuckets\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestInletOutletSeparatedFromAutomaticSizeBuckets","Output":"--- PASS: TestInletOutletSeparatedFromAutomaticSizeBuckets (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestInletOutletSeparatedFromAutomaticSizeBuckets","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename","Output":"=== RUN   TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename","Output":"--- PASS: TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReadOnlyRefreshKeepsUserSizesAfterUniqueChineseRename","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRefreshCannotRemapAmbiguousOrChangedScope"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRefreshCannotRemapAmbiguousOrChangedScope","Output":"=== RUN   TestRefreshCannotRemapAmbiguousOrChangedScope\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRefreshCannotRemapAmbiguousOrChangedScope","Output":"--- PASS: TestRefreshCannotRemapAmbiguousOrChangedScope (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRefreshCannotRemapAmbiguousOrChangedScope","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativeCallKeepsPointerAliveAcrossCallbackGC"}
+{"Time":"2026-11-30T13:55:40.4463778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeCallKeepsPointerAliveAcrossCallbackGC","Output":"=== RUN   TestNativeCallKeepsPointerAliveAcrossCallbackGC\n"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeCallKeepsPointerAliveAcrossCallbackGC","Output":"--- PASS: TestNativeCallKeepsPointerAliveAcrossCallbackGC (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativeCallKeepsPointerAliveAcrossCallbackGC","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativePointerStructLayouts"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativePointerStructLayouts","Output":"=== RUN   TestNativePointerStructLayouts\n"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativePointerStructLayouts","Output":"--- PASS: TestNativePointerStructLayouts (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativePointerStructLayouts","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR62ReportSaysWhyOrthogonalMissing"}
+{"Time":"2026-11-30T13:55:40.4588949+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR62ReportSaysWhyOrthogonalMissing","Output":"=== RUN   TestR62ReportSaysWhyOrthogonalMissing\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR62ReportSaysWhyOrthogonalMissing","Output":"--- PASS: TestR62ReportSaysWhyOrthogonalMissing (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR62ReportSaysWhyOrthogonalMissing","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativeSkewnessStatisticsExactThresholdsAndBody"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeSkewnessStatisticsExactThresholdsAndBody","Output":"=== RUN   TestNativeSkewnessStatisticsExactThresholdsAndBody\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeSkewnessStatisticsExactThresholdsAndBody","Output":"--- PASS: TestNativeSkewnessStatisticsExactThresholdsAndBody (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativeSkewnessStatisticsExactThresholdsAndBody","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSkewDistributionCannotUsePartialOrInvalidMeasurements"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSkewDistributionCannotUsePartialOrInvalidMeasurements","Output":"=== RUN   TestSkewDistributionCannotUsePartialOrInvalidMeasurements\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSkewDistributionCannotUsePartialOrInvalidMeasurements","Output":"--- PASS: TestSkewDistributionCannotUsePartialOrInvalidMeasurements (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSkewDistributionCannotUsePartialOrInvalidMeasurements","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution","Output":"=== RUN   TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution","Output":"--- PASS: TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSnapshotOnlyAcceptsCompleteNativeSkewDistribution","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity","Output":"=== RUN   TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity","Output":"--- PASS: TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativeBodyBeforeAfterComparisonRequiresMatchingIdentity","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase"}
+{"Time":"2026-11-30T13:55:40.4726006+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase","Output":"=== RUN   TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase\n"}
+{"Time":"2026-11-30T13:55:40.5293981+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase","Output":"--- PASS: TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase (0.06s)\n"}
+{"Time":"2026-11-30T13:55:40.5299324+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDeepNativeQualityUsesOnlyExplicitFlagAndCanonicalPhase","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:40.5299324+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityHistoryUsesPerJobReceiptsAndSorts"}
+{"Time":"2026-11-30T13:55:40.5299324+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryUsesPerJobReceiptsAndSorts","Output":"=== RUN   TestQualityHistoryUsesPerJobReceiptsAndSorts\n"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryUsesPerJobReceiptsAndSorts","Output":"--- PASS: TestQualityHistoryUsesPerJobReceiptsAndSorts (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityHistoryUsesPerJobReceiptsAndSorts","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition","Output":"=== RUN   TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition\n"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition","Output":"--- PASS: TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityHistoryRejectsDifferentGeometryAndMissingDefinition","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLoadQualityHistoryDoesNotModifyReceipts"}
+{"Time":"2026-11-30T13:55:40.5438576+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLoadQualityHistoryDoesNotModifyReceipts","Output":"=== RUN   TestLoadQualityHistoryDoesNotModifyReceipts\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLoadQualityHistoryDoesNotModifyReceipts","Output":"--- PASS: TestLoadQualityHistoryDoesNotModifyReceipts (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLoadQualityHistoryDoesNotModifyReceipts","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityHistoryUsesExactUnixCompletionTime"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryUsesExactUnixCompletionTime","Output":"=== RUN   TestQualityHistoryUsesExactUnixCompletionTime\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryUsesExactUnixCompletionTime","Output":"--- PASS: TestQualityHistoryUsesExactUnixCompletionTime (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityHistoryUsesExactUnixCompletionTime","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualitySnapshotsNormalizeWindowsPathSeparators"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsNormalizeWindowsPathSeparators","Output":"=== RUN   TestQualitySnapshotsNormalizeWindowsPathSeparators\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsNormalizeWindowsPathSeparators","Output":"--- PASS: TestQualitySnapshotsNormalizeWindowsPathSeparators (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualitySnapshotsNormalizeWindowsPathSeparators","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentSkewSources"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentSkewSources","Output":"=== RUN   TestQualitySnapshotsRejectDifferentSkewSources\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentSkewSources","Output":"--- PASS: TestQualitySnapshotsRejectDifferentSkewSources (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentSkewSources","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentMeshSystems"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentMeshSystems","Output":"=== RUN   TestQualitySnapshotsRejectDifferentMeshSystems\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentMeshSystems","Output":"--- PASS: TestQualitySnapshotsRejectDifferentMeshSystems (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualitySnapshotsRejectDifferentMeshSystems","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityHistoryNativeDistributionWithLegacyElementCountFallback"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryNativeDistributionWithLegacyElementCountFallback","Output":"=== RUN   TestQualityHistoryNativeDistributionWithLegacyElementCountFallback\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityHistoryNativeDistributionWithLegacyElementCountFallback","Output":"--- PASS: TestQualityHistoryNativeDistributionWithLegacyElementCountFallback (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityHistoryNativeDistributionWithLegacyElementCountFallback","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate","Output":"=== RUN   TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate","Output":"--- PASS: TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualitySnapshotsReferenceDeltasKeepStrictGeometryGate","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue"}
+{"Time":"2026-11-30T13:55:40.5589723+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue","Output":"=== RUN   TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue\n"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue","Output":"--- PASS: TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityReportHidesUnavailableOrthogonalCardWithoutFakingValue","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAnalysisReportOmitsFourEntirelyUnavailableMetrics"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisReportOmitsFourEntirelyUnavailableMetrics","Output":"=== RUN   TestAnalysisReportOmitsFourEntirelyUnavailableMetrics\n"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAnalysisReportOmitsFourEntirelyUnavailableMetrics","Output":"--- PASS: TestAnalysisReportOmitsFourEntirelyUnavailableMetrics (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAnalysisReportOmitsFourEntirelyUnavailableMetrics","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWorksheetQualityBoundsReadFromNativeReceipt"}
+{"Time":"2026-11-30T13:55:40.5759216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetQualityBoundsReadFromNativeReceipt","Output":"=== RUN   TestWorksheetQualityBoundsReadFromNativeReceipt\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetQualityBoundsReadFromNativeReceipt","Output":"--- PASS: TestWorksheetQualityBoundsReadFromNativeReceipt (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWorksheetQualityBoundsReadFromNativeReceipt","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWorksheetBoundsRejectWrongMeshOrSource"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetBoundsRejectWrongMeshOrSource","Output":"=== RUN   TestWorksheetBoundsRejectWrongMeshOrSource\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetBoundsRejectWrongMeshOrSource","Output":"--- PASS: TestWorksheetBoundsRejectWrongMeshOrSource (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWorksheetBoundsRejectWrongMeshOrSource","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR51CanUpgradeR5Worker"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR51CanUpgradeR5Worker","Output":"=== RUN   TestR51CanUpgradeR5Worker\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR51CanUpgradeR5Worker","Output":"--- PASS: TestR51CanUpgradeR5Worker (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR51CanUpgradeR5Worker","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR5UpgradeAllowsUnchangedR4Worker"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR5UpgradeAllowsUnchangedR4Worker","Output":"=== RUN   TestR5UpgradeAllowsUnchangedR4Worker\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR5UpgradeAllowsUnchangedR4Worker","Output":"--- PASS: TestR5UpgradeAllowsUnchangedR4Worker (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR5UpgradeAllowsUnchangedR4Worker","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR62RecognizesReleasedR6Worker"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR62RecognizesReleasedR6Worker","Output":"=== RUN   TestR62RecognizesReleasedR6Worker\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR62RecognizesReleasedR6Worker","Output":"--- PASS: TestR62RecognizesReleasedR6Worker (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR62RecognizesReleasedR6Worker","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult"}
+{"Time":"2026-11-30T13:55:40.5763374+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult","Output":"=== RUN   TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult\n"}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult","Output":"--- PASS: TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult (0.03s)\n"}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71TerminalProgressErrorReleasesLeaseAndPreservesPriorResult","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock"}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock","Output":"=== RUN   TestR71UnknownAndUnfinishedProgressNeverUnlock\n"}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元"}
+{"Time":"2026-11-30T13:55:40.6099263+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元","Output":"=== RUN   TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元\n"}
+{"Time":"2026-11-30T13:55:40.6228926+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元","Output":"--- PASS: TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元 (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.6228926+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/定位警告单元","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.6228926+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成"}
+{"Time":"2026-11-30T13:55:40.6228926+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成","Output":"=== RUN   TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成\n"}
+{"Time":"2026-11-30T13:55:40.6390317+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成","Output":"--- PASS: TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成 (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.6390317+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务完成","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.6390317+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态"}
+{"Time":"2026-11-30T13:55:40.6390317+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态","Output":"=== RUN   TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态\n"}
+{"Time":"2026-11-30T13:55:40.6557878+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态","Output":"--- PASS: TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态 (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.6557878+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/等待任务状态","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.6557878+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败"}
+{"Time":"2026-11-30T13:55:40.6557878+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败","Output":"=== RUN   TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败\n"}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败","Output":"--- PASS: TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败 (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock/任务失败","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock","Output":"--- PASS: TestR71UnknownAndUnfinishedProgressNeverUnlock (0.06s)\n"}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71UnknownAndUnfinishedProgressNeverUnlock","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71PerJobReceiptCanRepairLastResultAndRelease"}
+{"Time":"2026-11-30T13:55:40.6675721+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71PerJobReceiptCanRepairLastResultAndRelease","Output":"=== RUN   TestR71PerJobReceiptCanRepairLastResultAndRelease\n"}
+{"Time":"2026-11-30T13:55:40.6819644+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71PerJobReceiptCanRepairLastResultAndRelease","Output":"--- PASS: TestR71PerJobReceiptCanRepairLastResultAndRelease (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.6819644+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71PerJobReceiptCanRepairLastResultAndRelease","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.6819644+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71MismatchedTerminalMarkerDoesNotRelease"}
+{"Time":"2026-11-30T13:55:40.6819644+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71MismatchedTerminalMarkerDoesNotRelease","Output":"=== RUN   TestR71MismatchedTerminalMarkerDoesNotRelease\n"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71MismatchedTerminalMarkerDoesNotRelease","Output":"--- PASS: TestR71MismatchedTerminalMarkerDoesNotRelease (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71MismatchedTerminalMarkerDoesNotRelease","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71R7WorkerUpgradeHashRegistered"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71R7WorkerUpgradeHashRegistered","Output":"=== RUN   TestR71R7WorkerUpgradeHashRegistered\n"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71R7WorkerUpgradeHashRegistered","Output":"--- PASS: TestR71R7WorkerUpgradeHashRegistered (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71R7WorkerUpgradeHashRegistered","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR71StatusReportsRecoveredTerminalInsteadOfUnknown"}
+{"Time":"2026-11-30T13:55:40.6961101+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71StatusReportsRecoveredTerminalInsteadOfUnknown","Output":"=== RUN   TestR71StatusReportsRecoveredTerminalInsteadOfUnknown\n"}
+{"Time":"2026-11-30T13:55:40.7239939+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR71StatusReportsRecoveredTerminalInsteadOfUnknown","Output":"--- PASS: TestR71StatusReportsRecoveredTerminalInsteadOfUnknown (0.03s)\n"}
+{"Time":"2026-11-30T13:55:40.7239939+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR71StatusReportsRecoveredTerminalInsteadOfUnknown","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:40.7239939+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR72UpgradePreviousPortScripts"}
+{"Time":"2026-11-30T13:55:40.7239939+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR72UpgradePreviousPortScripts","Output":"=== RUN   TestR72UpgradePreviousPortScripts\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR72UpgradePreviousPortScripts","Output":"--- PASS: TestR72UpgradePreviousPortScripts (0.05s)\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR72UpgradePreviousPortScripts","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR72NeverOverwritesCustomServerFinder"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR72NeverOverwritesCustomServerFinder","Output":"=== RUN   TestR72NeverOverwritesCustomServerFinder\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR72NeverOverwritesCustomServerFinder","Output":"--- PASS: TestR72NeverOverwritesCustomServerFinder (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR72NeverOverwritesCustomServerFinder","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits","Output":"=== RUN   TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits","Output":"--- PASS: TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR741AcceptsVerifiedR74WorkerAndRejectsManualEdits","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR76R75AssetsCanUpgradeWithoutBlindOverwrite"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR76R75AssetsCanUpgradeWithoutBlindOverwrite","Output":"=== RUN   TestR76R75AssetsCanUpgradeWithoutBlindOverwrite\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR76R75AssetsCanUpgradeWithoutBlindOverwrite","Output":"--- PASS: TestR76R75AssetsCanUpgradeWithoutBlindOverwrite (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR76R75AssetsCanUpgradeWithoutBlindOverwrite","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80CandidatePlanDoesNotTruncateAt24"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80CandidatePlanDoesNotTruncateAt24","Output":"=== RUN   TestR80CandidatePlanDoesNotTruncateAt24\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80CandidatePlanDoesNotTruncateAt24","Output":"--- PASS: TestR80CandidatePlanDoesNotTruncateAt24 (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80CandidatePlanDoesNotTruncateAt24","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR7CancellationIsDurableAndScoped"}
+{"Time":"2026-11-30T13:55:40.778937+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7CancellationIsDurableAndScoped","Output":"=== RUN   TestR7CancellationIsDurableAndScoped\n"}
+{"Time":"2026-11-30T13:55:40.7992697+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7CancellationIsDurableAndScoped","Output":"--- PASS: TestR7CancellationIsDurableAndScoped (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.7992697+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR7CancellationIsDurableAndScoped","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.7992697+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR7ReconcileOnlyVerifiedTerminalLease"}
+{"Time":"2026-11-30T13:55:40.7992697+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7ReconcileOnlyVerifiedTerminalLease","Output":"=== RUN   TestR7ReconcileOnlyVerifiedTerminalLease\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7ReconcileOnlyVerifiedTerminalLease","Output":"--- PASS: TestR7ReconcileOnlyVerifiedTerminalLease (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR7ReconcileOnlyVerifiedTerminalLease","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR7EmptyCandidateDiagnosticNotPublishable"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7EmptyCandidateDiagnosticNotPublishable","Output":"=== RUN   TestR7EmptyCandidateDiagnosticNotPublishable\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7EmptyCandidateDiagnosticNotPublishable","Output":"--- PASS: TestR7EmptyCandidateDiagnosticNotPublishable (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR7EmptyCandidateDiagnosticNotPublishable","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR7UpgradeFromR632Files"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7UpgradeFromR632Files","Output":"=== RUN   TestR7UpgradeFromR632Files\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7UpgradeFromR632Files","Output":"    r7_upgrade_integration_test.go:12: old release fixture not present in distribution\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR7UpgradeFromR632Files","Output":"--- SKIP: TestR7UpgradeFromR632Files (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"skip","Package":"automesh2024r2","Test":"TestR7UpgradeFromR632Files","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80AcceptsExactR79ReleaseScriptsOnly"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80AcceptsExactR79ReleaseScriptsOnly","Output":"=== RUN   TestR80AcceptsExactR79ReleaseScriptsOnly\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80AcceptsExactR79ReleaseScriptsOnly","Output":"--- PASS: TestR80AcceptsExactR79ReleaseScriptsOnly (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80AcceptsExactR79ReleaseScriptsOnly","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR802AcceptsExactR801AssetsForInPlaceUpgrade"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802AcceptsExactR801AssetsForInPlaceUpgrade","Output":"=== RUN   TestR802AcceptsExactR801AssetsForInPlaceUpgrade\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802AcceptsExactR801AssetsForInPlaceUpgrade","Output":"--- PASS: TestR802AcceptsExactR801AssetsForInPlaceUpgrade (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR802AcceptsExactR801AssetsForInPlaceUpgrade","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR804AllowsExactR803AssetsForInPlaceUpgrade"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804AllowsExactR803AssetsForInPlaceUpgrade","Output":"=== RUN   TestR804AllowsExactR803AssetsForInPlaceUpgrade\n"}
+{"Time":"2026-11-30T13:55:40.8231638+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804AllowsExactR803AssetsForInPlaceUpgrade","Output":"--- PASS: TestR804AllowsExactR803AssetsForInPlaceUpgrade (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR804AllowsExactR803AssetsForInPlaceUpgrade","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRecommendationsAreRealNamedAndKeepBoundaries"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRecommendationsAreRealNamedAndKeepBoundaries","Output":"=== RUN   TestRecommendationsAreRealNamedAndKeepBoundaries\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRecommendationsAreRealNamedAndKeepBoundaries","Output":"--- PASS: TestRecommendationsAreRealNamedAndKeepBoundaries (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRecommendationsAreRealNamedAndKeepBoundaries","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestManualPerItemOverrideAndGroupSeparation"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestManualPerItemOverrideAndGroupSeparation","Output":"=== RUN   TestManualPerItemOverrideAndGroupSeparation\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestManualPerItemOverrideAndGroupSeparation","Output":"--- PASS: TestManualPerItemOverrideAndGroupSeparation (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestManualPerItemOverrideAndGroupSeparation","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDefaultAutoActivationNeverOverlaps"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDefaultAutoActivationNeverOverlaps","Output":"=== RUN   TestDefaultAutoActivationNeverOverlaps\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDefaultAutoActivationNeverOverlaps","Output":"--- PASS: TestDefaultAutoActivationNeverOverlaps (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDefaultAutoActivationNeverOverlaps","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestGlobalUnitConversionAndUnknown"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestGlobalUnitConversionAndUnknown","Output":"=== RUN   TestGlobalUnitConversionAndUnknown\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestGlobalUnitConversionAndUnknown","Output":"--- PASS: TestGlobalUnitConversionAndUnknown (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestGlobalUnitConversionAndUnknown","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSurfacePreviewIsNotMistakenForCellCount"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSurfacePreviewIsNotMistakenForCellCount","Output":"=== RUN   TestSurfacePreviewIsNotMistakenForCellCount\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSurfacePreviewIsNotMistakenForCellCount","Output":"--- PASS: TestSurfacePreviewIsNotMistakenForCellCount (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSurfacePreviewIsNotMistakenForCellCount","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize","Output":"=== RUN   TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize","Output":"--- PASS: TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestBulkSizeNeverChangesSelectionAndOnRestoresSavedSize","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestGroupToggleRetainsIndividualSizesAcrossSwitches"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestGroupToggleRetainsIndividualSizesAcrossSwitches","Output":"=== RUN   TestGroupToggleRetainsIndividualSizesAcrossSwitches\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestGroupToggleRetainsIndividualSizesAcrossSwitches","Output":"--- PASS: TestGroupToggleRetainsIndividualSizesAcrossSwitches (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestGroupToggleRetainsIndividualSizesAcrossSwitches","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"run","Package":"automesh2024r2","Test":"TestHTMLReportEscapesProject"}
+{"Time":"2026-11-30T13:55:40.8236802+08:00","Action":"output","Package":"automesh2024r2","Test":"TestHTMLReportEscapesProject","Output":"=== RUN   TestHTMLReportEscapesProject\n"}
+{"Time":"2026-11-30T13:55:40.8361778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestHTMLReportEscapesProject","Output":"--- PASS: TestHTMLReportEscapesProject (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.8361778+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestHTMLReportEscapesProject","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.8361778+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRiskReportAlwaysShowsExplicitResult"}
+{"Time":"2026-11-30T13:55:40.8361778+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRiskReportAlwaysShowsExplicitResult","Output":"=== RUN   TestRiskReportAlwaysShowsExplicitResult\n"}
+{"Time":"2026-11-30T13:55:40.8489243+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRiskReportAlwaysShowsExplicitResult","Output":"--- PASS: TestRiskReportAlwaysShowsExplicitResult (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.8489243+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRiskReportAlwaysShowsExplicitResult","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.8489243+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy"}
+{"Time":"2026-11-30T13:55:40.8489243+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy","Output":"=== RUN   TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy\n"}
+{"Time":"2026-11-30T13:55:40.8602309+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy","Output":"--- PASS: TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.8607488+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRiskReportNoSamplesIsNotMisrepresentedAsHealthy","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.8607488+08:00","Action":"run","Package":"automesh2024r2","Test":"TestPublishingDoesNotOverwriteQualityReport"}
+{"Time":"2026-11-30T13:55:40.8607488+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPublishingDoesNotOverwriteQualityReport","Output":"=== RUN   TestPublishingDoesNotOverwriteQualityReport\n"}
+{"Time":"2026-11-30T13:55:40.8786513+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPublishingDoesNotOverwriteQualityReport","Output":"--- PASS: TestPublishingDoesNotOverwriteQualityReport (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.8786513+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestPublishingDoesNotOverwriteQualityReport","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.8786513+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWorksheetCountsAndRealMetricDataAreShown"}
+{"Time":"2026-11-30T13:55:40.8786513+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetCountsAndRealMetricDataAreShown","Output":"=== RUN   TestWorksheetCountsAndRealMetricDataAreShown\n"}
+{"Time":"2026-11-30T13:55:40.8970138+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorksheetCountsAndRealMetricDataAreShown","Output":"--- PASS: TestWorksheetCountsAndRealMetricDataAreShown (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.8970138+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWorksheetCountsAndRealMetricDataAreShown","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.8970138+08:00","Action":"run","Package":"automesh2024r2","Test":"TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup"}
+{"Time":"2026-11-30T13:55:40.8970138+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup","Output":"=== RUN   TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup","Output":"--- PASS: TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestOfficialZeroMarkerReportDoesNotPretendItCreatedGroup","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEQReviewGroupsOnlyVerifiedValues"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEQReviewGroupsOnlyVerifiedValues","Output":"=== RUN   TestEQReviewGroupsOnlyVerifiedValues\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEQReviewGroupsOnlyVerifiedValues","Output":"--- PASS: TestEQReviewGroupsOnlyVerifiedValues (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEQReviewGroupsOnlyVerifiedValues","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"run","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsExhaustedAndOverlapReadOnly"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsExhaustedAndOverlapReadOnly","Output":"=== RUN   TestBudgetDiagnosticsExhaustedAndOverlapReadOnly\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsExhaustedAndOverlapReadOnly","Output":"--- PASS: TestBudgetDiagnosticsExhaustedAndOverlapReadOnly (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsExhaustedAndOverlapReadOnly","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"run","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsFullyCoveredAndDifferentBody"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsFullyCoveredAndDifferentBody","Output":"=== RUN   TestBudgetDiagnosticsFullyCoveredAndDifferentBody\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsFullyCoveredAndDifferentBody","Output":"--- PASS: TestBudgetDiagnosticsFullyCoveredAndDifferentBody (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestBudgetDiagnosticsFullyCoveredAndDifferentBody","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewBulkNativeControlsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkNativeControlsDoNotOverlap","Output":"=== RUN   TestReviewBulkNativeControlsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkNativeControlsDoNotOverlap","Output":"--- PASS: TestReviewBulkNativeControlsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewBulkNativeControlsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"run","Package":"automesh2024r2","Test":"TestReviewBulkCommandsAreWiredAndNoAutoACT"}
+{"Time":"2026-11-30T13:55:40.9133672+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkCommandsAreWiredAndNoAutoACT","Output":"=== RUN   TestReviewBulkCommandsAreWiredAndNoAutoACT\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestReviewBulkCommandsAreWiredAndNoAutoACT","Output":"--- PASS: TestReviewBulkCommandsAreWiredAndNoAutoACT (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestReviewBulkCommandsAreWiredAndNoAutoACT","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewSeparatesEngineeringGeometryAndQuality"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewSeparatesEngineeringGeometryAndQuality","Output":"=== RUN   TestSharedDataViewSeparatesEngineeringGeometryAndQuality\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewSeparatesEngineeringGeometryAndQuality","Output":"--- PASS: TestSharedDataViewSeparatesEngineeringGeometryAndQuality (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewSeparatesEngineeringGeometryAndQuality","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewDoesNotTreatSyncAsGeometryScan"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewDoesNotTreatSyncAsGeometryScan","Output":"=== RUN   TestSharedDataViewDoesNotTreatSyncAsGeometryScan\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewDoesNotTreatSyncAsGeometryScan","Output":"--- PASS: TestSharedDataViewDoesNotTreatSyncAsGeometryScan (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewDoesNotTreatSyncAsGeometryScan","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload","Output":"=== RUN   TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload","Output":"--- PASS: TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewMarksMeshSwitchStaleWithoutDroppingPayload","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch","Output":"=== RUN   TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch","Output":"--- PASS: TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewMarksGeometryAndQualityFingerprintMismatch","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics","Output":"=== RUN   TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics","Output":"--- PASS: TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewExposesPartialQualityInsteadOfInventingMissingMetrics","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewPrioritizesRunningAndFailureStates"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewPrioritizesRunningAndFailureStates","Output":"=== RUN   TestSharedDataViewPrioritizesRunningAndFailureStates\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewPrioritizesRunningAndFailureStates","Output":"--- PASS: TestSharedDataViewPrioritizesRunningAndFailureStates (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewPrioritizesRunningAndFailureStates","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewRejectsMeshSignatureMismatch"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewRejectsMeshSignatureMismatch","Output":"=== RUN   TestSharedDataViewRejectsMeshSignatureMismatch\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewRejectsMeshSignatureMismatch","Output":"--- PASS: TestSharedDataViewRejectsMeshSignatureMismatch (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewRejectsMeshSignatureMismatch","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFullGeometryScanCanStartBeforeAnySnapshot"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFullGeometryScanCanStartBeforeAnySnapshot","Output":"=== RUN   TestFullGeometryScanCanStartBeforeAnySnapshot\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFullGeometryScanCanStartBeforeAnySnapshot","Output":"--- PASS: TestFullGeometryScanCanStartBeforeAnySnapshot (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFullGeometryScanCanStartBeforeAnySnapshot","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive","Output":"=== RUN   TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive","Output":"--- PASS: TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewTreatsWindowsProjectPathsCaseAndSlashInsensitive","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSnapshotRootMeshSignatureSurvivesJSON"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSnapshotRootMeshSignatureSurvivesJSON","Output":"=== RUN   TestSnapshotRootMeshSignatureSurvivesJSON\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSnapshotRootMeshSignatureSurvivesJSON","Output":"--- PASS: TestSnapshotRootMeshSignatureSurvivesJSON (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSnapshotRootMeshSignatureSurvivesJSON","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewComparesRootMeshSignature"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewComparesRootMeshSignature","Output":"=== RUN   TestSharedDataViewComparesRootMeshSignature\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewComparesRootMeshSignature","Output":"--- PASS: TestSharedDataViewComparesRootMeshSignature (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewComparesRootMeshSignature","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSharedDataViewNoMeshIsExplicitlyUnmeasured"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewNoMeshIsExplicitlyUnmeasured","Output":"=== RUN   TestSharedDataViewNoMeshIsExplicitlyUnmeasured\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSharedDataViewNoMeshIsExplicitlyUnmeasured","Output":"--- PASS: TestSharedDataViewNoMeshIsExplicitlyUnmeasured (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSharedDataViewNoMeshIsExplicitlyUnmeasured","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814NewButtonsReachDispatcher"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814NewButtonsReachDispatcher","Output":"=== RUN   TestR814NewButtonsReachDispatcher\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814NewButtonsReachDispatcher","Output":"--- PASS: TestR814NewButtonsReachDispatcher (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814NewButtonsReachDispatcher","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal"}
+{"Time":"2026-11-30T13:55:40.9144566+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal","Output":"=== RUN   TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal\n"}
+{"Time":"2026-11-30T13:55:40.9565681+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal","Output":"--- PASS: TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal (0.04s)\n"}
+{"Time":"2026-11-30T13:55:40.95708+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814NativeApplyEnablesOnlySelectedGroupAndSaveAllStaysLocal","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:40.95708+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR815GroupRowsExposePublishState"}
+{"Time":"2026-11-30T13:55:40.95708+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR815GroupRowsExposePublishState","Output":"=== RUN   TestR815GroupRowsExposePublishState\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR815GroupRowsExposePublishState","Output":"--- PASS: TestR815GroupRowsExposePublishState (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR815GroupRowsExposePublishState","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814VerifiedCylinderSeparatesThinAndHole"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814VerifiedCylinderSeparatesThinAndHole","Output":"=== RUN   TestR814VerifiedCylinderSeparatesThinAndHole\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814VerifiedCylinderSeparatesThinAndHole","Output":"--- PASS: TestR814VerifiedCylinderSeparatesThinAndHole (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814VerifiedCylinderSeparatesThinAndHole","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814MixedSizeDoesNotPretendUniform"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814MixedSizeDoesNotPretendUniform","Output":"=== RUN   TestR814MixedSizeDoesNotPretendUniform\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814MixedSizeDoesNotPretendUniform","Output":"--- PASS: TestR814MixedSizeDoesNotPretendUniform (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814MixedSizeDoesNotPretendUniform","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814SendDraftSurvivesWithBoundarySizes"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814SendDraftSurvivesWithBoundarySizes","Output":"=== RUN   TestR814SendDraftSurvivesWithBoundarySizes\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814SendDraftSurvivesWithBoundarySizes","Output":"--- PASS: TestR814SendDraftSurvivesWithBoundarySizes (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814SendDraftSurvivesWithBoundarySizes","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814ActualGlobalSmallAndScientificQuantity"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ActualGlobalSmallAndScientificQuantity","Output":"=== RUN   TestR814ActualGlobalSmallAndScientificQuantity\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ActualGlobalSmallAndScientificQuantity","Output":"--- PASS: TestR814ActualGlobalSmallAndScientificQuantity (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814ActualGlobalSmallAndScientificQuantity","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814ReportsActualGlobalAndTransferChanges"}
+{"Time":"2026-11-30T13:55:40.9607589+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ReportsActualGlobalAndTransferChanges","Output":"=== RUN   TestR814ReportsActualGlobalAndTransferChanges\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ReportsActualGlobalAndTransferChanges","Output":"--- PASS: TestR814ReportsActualGlobalAndTransferChanges (0.01s)\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814ReportsActualGlobalAndTransferChanges","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor","Output":"=== RUN   TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor","Output":"--- PASS: TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR814ThinGroupProtectsSmallestWidthAndWarnsBelowFloor","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR815UnappliedGlobalCannotLookPublished"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR815UnappliedGlobalCannotLookPublished","Output":"=== RUN   TestR815UnappliedGlobalCannotLookPublished\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR815UnappliedGlobalCannotLookPublished","Output":"--- PASS: TestR815UnappliedGlobalCannotLookPublished (0.00s)\n"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR815UnappliedGlobalCannotLookPublished","Elapsed":0}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview"}
+{"Time":"2026-11-30T13:55:40.9728126+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview","Output":"=== RUN   TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview\n"}
+{"Time":"2026-11-30T13:55:40.9957271+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview","Output":"--- PASS: TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview (0.02s)\n"}
+{"Time":"2026-11-30T13:55:40.9957271+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR74MarkedRangeCanBeViewedBeforeOptimizationPreview","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:40.9957271+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent"}
+{"Time":"2026-11-30T13:55:40.9962377+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent","Output":"=== RUN   TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent\n"}
+{"Time":"2026-11-30T13:55:41.0150719+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent","Output":"--- PASS: TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent (0.02s)\n"}
+{"Time":"2026-11-30T13:55:41.0150719+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR74OldOrIncorrectMarkerMustNotBePresentedAsCurrent","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:41.0150719+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR74SkewRangeTaskSerializesBothLimits"}
+{"Time":"2026-11-30T13:55:41.0150719+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74SkewRangeTaskSerializesBothLimits","Output":"=== RUN   TestR74SkewRangeTaskSerializesBothLimits\n"}
+{"Time":"2026-11-30T13:55:41.0558131+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74SkewRangeTaskSerializesBothLimits","Output":"--- PASS: TestR74SkewRangeTaskSerializesBothLimits (0.04s)\n"}
+{"Time":"2026-11-30T13:55:41.0558131+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR74SkewRangeTaskSerializesBothLimits","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:41.0558131+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR74InvalidSkewRangesNeverCreateTaskLease"}
+{"Time":"2026-11-30T13:55:41.0558131+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74InvalidSkewRangesNeverCreateTaskLease","Output":"=== RUN   TestR74InvalidSkewRangesNeverCreateTaskLease\n"}
+{"Time":"2026-11-30T13:55:41.0591283+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR74InvalidSkewRangesNeverCreateTaskLease","Output":"--- PASS: TestR74InvalidSkewRangesNeverCreateTaskLease (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.0591283+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR74InvalidSkewRangesNeverCreateTaskLease","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.0591283+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSmallFeatureReadOnlyLocalCADHint"}
+{"Time":"2026-11-30T13:55:41.0591283+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureReadOnlyLocalCADHint","Output":"=== RUN   TestSmallFeatureReadOnlyLocalCADHint\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureReadOnlyLocalCADHint","Output":"--- PASS: TestSmallFeatureReadOnlyLocalCADHint (0.02s)\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSmallFeatureReadOnlyLocalCADHint","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSmallFeatureDoesNotInventUnknownScope"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureDoesNotInventUnknownScope","Output":"=== RUN   TestSmallFeatureDoesNotInventUnknownScope\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureDoesNotInventUnknownScope","Output":"--- PASS: TestSmallFeatureDoesNotInventUnknownScope (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSmallFeatureDoesNotInventUnknownScope","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSmallFeatureBBoxAmbiguityFailsClosed"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureBBoxAmbiguityFailsClosed","Output":"=== RUN   TestSmallFeatureBBoxAmbiguityFailsClosed\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSmallFeatureBBoxAmbiguityFailsClosed","Output":"--- PASS: TestSmallFeatureBBoxAmbiguityFailsClosed (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSmallFeatureBBoxAmbiguityFailsClosed","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR811AcceptsExactPreviousMainline"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR811AcceptsExactPreviousMainline","Output":"=== RUN   TestR811AcceptsExactPreviousMainline\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR811AcceptsExactPreviousMainline","Output":"--- PASS: TestR811AcceptsExactPreviousMainline (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR811AcceptsExactPreviousMainline","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR812AcceptsPreviousBootstrapAssets"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR812AcceptsPreviousBootstrapAssets","Output":"=== RUN   TestR812AcceptsPreviousBootstrapAssets\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR812AcceptsPreviousBootstrapAssets","Output":"--- PASS: TestR812AcceptsPreviousBootstrapAssets (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR812AcceptsPreviousBootstrapAssets","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"run","Package":"automesh2024r2","Test":"TestStartupWritesReadyDiagnosticWithoutTouchingTasks"}
+{"Time":"2026-11-30T13:55:41.0842115+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupWritesReadyDiagnosticWithoutTouchingTasks","Output":"=== RUN   TestStartupWritesReadyDiagnosticWithoutTouchingTasks\n"}
+{"Time":"2026-11-30T13:55:41.1362696+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupWritesReadyDiagnosticWithoutTouchingTasks","Output":"--- PASS: TestStartupWritesReadyDiagnosticWithoutTouchingTasks (0.05s)\n"}
+{"Time":"2026-11-30T13:55:41.1362696+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestStartupWritesReadyDiagnosticWithoutTouchingTasks","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:41.1362696+08:00","Action":"run","Package":"automesh2024r2","Test":"TestStartupPreservesUnconfirmedTaskAndShowsActualError"}
+{"Time":"2026-11-30T13:55:41.1362696+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupPreservesUnconfirmedTaskAndShowsActualError","Output":"=== RUN   TestStartupPreservesUnconfirmedTaskAndShowsActualError\n"}
+{"Time":"2026-11-30T13:55:41.1998084+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupPreservesUnconfirmedTaskAndShowsActualError","Output":"--- PASS: TestStartupPreservesUnconfirmedTaskAndShowsActualError (0.06s)\n"}
+{"Time":"2026-11-30T13:55:41.1998084+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestStartupPreservesUnconfirmedTaskAndShowsActualError","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:41.1998084+08:00","Action":"run","Package":"automesh2024r2","Test":"TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease"}
+{"Time":"2026-11-30T13:55:41.1998084+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease","Output":"=== RUN   TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease\n"}
+{"Time":"2026-11-30T13:55:41.2197607+08:00","Action":"output","Package":"automesh2024r2","Test":"TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease","Output":"--- PASS: TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease (0.02s)\n"}
+{"Time":"2026-11-30T13:55:41.2197607+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestStartupWithOldLeaseBlocksUpdateAndDoesNotDeleteLease","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:41.2202994+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedKeepsSource"}
+{"Time":"2026-11-30T13:55:41.2202994+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedKeepsSource","Output":"=== RUN   TestCopyWorkspaceVerifiedKeepsSource\n"}
+{"Time":"2026-11-30T13:55:41.2335742+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedKeepsSource","Output":"--- PASS: TestCopyWorkspaceVerifiedKeepsSource (0.01s)\n"}
+{"Time":"2026-11-30T13:55:41.2335742+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedKeepsSource","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:41.2342973+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths"}
+{"Time":"2026-11-30T13:55:41.2342973+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths","Output":"=== RUN   TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths\n"}
+{"Time":"2026-11-30T13:55:41.2401906+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths","Output":"--- PASS: TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths (0.01s)\n"}
+{"Time":"2026-11-30T13:55:41.2401906+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsOverwriteAndNestedPaths","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:41.2401906+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsSymlink"}
+{"Time":"2026-11-30T13:55:41.2401906+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsSymlink","Output":"=== RUN   TestCopyWorkspaceVerifiedRejectsSymlink\n"}
+{"Time":"2026-11-30T13:55:41.2422901+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsSymlink","Output":"    storage_config_test.go:51: symlink E:\\THING\\W.F\\YY\\FZMN\\AFAM\\AutoMesh\\AutoMesh_R8_1_BatchHotspot_20261110_Full\\source\\testtmp\\TestCopyWorkspaceVerifiedRejectsSymlink3583009640\\001\\outside E:\\THING\\W.F\\YY\\FZMN\\AFAM\\AutoMesh\\AutoMesh_R8_1_BatchHotspot_20261110_Full\\source\\testtmp\\TestCopyWorkspaceVerifiedRejectsSymlink3583009640\\001\\src\\link: A required privilege is not held by the client.\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsSymlink","Output":"--- SKIP: TestCopyWorkspaceVerifiedRejectsSymlink (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"skip","Package":"automesh2024r2","Test":"TestCopyWorkspaceVerifiedRejectsSymlink","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDataDirectoryRejectsRelative"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDataDirectoryRejectsRelative","Output":"=== RUN   TestDataDirectoryRejectsRelative\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDataDirectoryRejectsRelative","Output":"--- PASS: TestDataDirectoryRejectsRelative (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDataDirectoryRejectsRelative","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestUnrecognizedWorkerNotOverwritten"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnrecognizedWorkerNotOverwritten","Output":"=== RUN   TestUnrecognizedWorkerNotOverwritten\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnrecognizedWorkerNotOverwritten","Output":"--- PASS: TestUnrecognizedWorkerNotOverwritten (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestUnrecognizedWorkerNotOverwritten","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestSubmitPersistsLogicalJobAndFirstAttempt"}
+{"Time":"2026-11-30T13:55:41.2434062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitPersistsLogicalJobAndFirstAttempt","Output":"=== RUN   TestSubmitPersistsLogicalJobAndFirstAttempt\n"}
+{"Time":"2026-11-30T13:55:41.2992179+08:00","Action":"output","Package":"automesh2024r2","Test":"TestSubmitPersistsLogicalJobAndFirstAttempt","Output":"--- PASS: TestSubmitPersistsLogicalJobAndFirstAttempt (0.06s)\n"}
+{"Time":"2026-11-30T13:55:41.2992179+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestSubmitPersistsLogicalJobAndFirstAttempt","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:41.2992179+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskLifecycleWaitingRunningAndStalledAreDistinct"}
+{"Time":"2026-11-30T13:55:41.2992179+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskLifecycleWaitingRunningAndStalledAreDistinct","Output":"=== RUN   TestTaskLifecycleWaitingRunningAndStalledAreDistinct\n"}
+{"Time":"2026-11-30T13:55:41.4108394+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskLifecycleWaitingRunningAndStalledAreDistinct","Output":"--- PASS: TestTaskLifecycleWaitingRunningAndStalledAreDistinct (0.11s)\n"}
+{"Time":"2026-11-30T13:55:41.4108394+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskLifecycleWaitingRunningAndStalledAreDistinct","Elapsed":0.11}
+{"Time":"2026-11-30T13:55:41.4108394+08:00","Action":"run","Package":"automesh2024r2","Test":"TestVerifiedFailureCanCreateLinkedManualRetry"}
+{"Time":"2026-11-30T13:55:41.4108394+08:00","Action":"output","Package":"automesh2024r2","Test":"TestVerifiedFailureCanCreateLinkedManualRetry","Output":"=== RUN   TestVerifiedFailureCanCreateLinkedManualRetry\n"}
+{"Time":"2026-11-30T13:55:41.505767+08:00","Action":"output","Package":"automesh2024r2","Test":"TestVerifiedFailureCanCreateLinkedManualRetry","Output":"--- PASS: TestVerifiedFailureCanCreateLinkedManualRetry (0.09s)\n"}
+{"Time":"2026-11-30T13:55:41.505767+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestVerifiedFailureCanCreateLinkedManualRetry","Elapsed":0.09}
+{"Time":"2026-11-30T13:55:41.505767+08:00","Action":"run","Package":"automesh2024r2","Test":"TestPendingVerificationBlocksRetryUntilExplicitConfirmation"}
+{"Time":"2026-11-30T13:55:41.505767+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPendingVerificationBlocksRetryUntilExplicitConfirmation","Output":"=== RUN   TestPendingVerificationBlocksRetryUntilExplicitConfirmation\n"}
+{"Time":"2026-11-30T13:55:41.606825+08:00","Action":"output","Package":"automesh2024r2","Test":"TestPendingVerificationBlocksRetryUntilExplicitConfirmation","Output":"--- PASS: TestPendingVerificationBlocksRetryUntilExplicitConfirmation (0.10s)\n"}
+{"Time":"2026-11-30T13:55:41.606825+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestPendingVerificationBlocksRetryUntilExplicitConfirmation","Elapsed":0.1}
+{"Time":"2026-11-30T13:55:41.606825+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLegacyTaskAndReceiptRemainReadable"}
+{"Time":"2026-11-30T13:55:41.606825+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLegacyTaskAndReceiptRemainReadable","Output":"=== RUN   TestLegacyTaskAndReceiptRemainReadable\n"}
+{"Time":"2026-11-30T13:55:41.6401878+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLegacyTaskAndReceiptRemainReadable","Output":"--- PASS: TestLegacyTaskAndReceiptRemainReadable (0.03s)\n"}
+{"Time":"2026-11-30T13:55:41.6401878+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLegacyTaskAndReceiptRemainReadable","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:41.6401878+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCancelledReceiptIsTerminalButNeverRetryable"}
+{"Time":"2026-11-30T13:55:41.6401878+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCancelledReceiptIsTerminalButNeverRetryable","Output":"=== RUN   TestCancelledReceiptIsTerminalButNeverRetryable\n"}
+{"Time":"2026-11-30T13:55:41.7150313+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCancelledReceiptIsTerminalButNeverRetryable","Output":"--- PASS: TestCancelledReceiptIsTerminalButNeverRetryable (0.08s)\n"}
+{"Time":"2026-11-30T13:55:41.7156488+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCancelledReceiptIsTerminalButNeverRetryable","Elapsed":0.08}
+{"Time":"2026-11-30T13:55:41.7156488+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskStateMachineRejectsTerminalRegression"}
+{"Time":"2026-11-30T13:55:41.7156488+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStateMachineRejectsTerminalRegression","Output":"=== RUN   TestTaskStateMachineRejectsTerminalRegression\n"}
+{"Time":"2026-11-30T13:55:41.7682898+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStateMachineRejectsTerminalRegression","Output":"--- PASS: TestTaskStateMachineRejectsTerminalRegression (0.05s)\n"}
+{"Time":"2026-11-30T13:55:41.7682898+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskStateMachineRejectsTerminalRegression","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:41.7682898+08:00","Action":"run","Package":"automesh2024r2","Test":"TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt"}
+{"Time":"2026-11-30T13:55:41.7682898+08:00","Action":"output","Package":"automesh2024r2","Test":"TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt","Output":"=== RUN   TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt\n"}
+{"Time":"2026-11-30T13:55:41.8155077+08:00","Action":"output","Package":"automesh2024r2","Test":"TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt","Output":"--- PASS: TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt (0.05s)\n"}
+{"Time":"2026-11-30T13:55:41.8155077+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestResultIdentityMismatchIsNotAcceptedForCurrentAttempt","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:41.8155077+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskHistoryJSONHasStableAttemptAssociation"}
+{"Time":"2026-11-30T13:55:41.8155077+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskHistoryJSONHasStableAttemptAssociation","Output":"=== RUN   TestTaskHistoryJSONHasStableAttemptAssociation\n"}
+{"Time":"2026-11-30T13:55:41.8621356+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskHistoryJSONHasStableAttemptAssociation","Output":"--- PASS: TestTaskHistoryJSONHasStableAttemptAssociation (0.05s)\n"}
+{"Time":"2026-11-30T13:55:41.8621356+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskHistoryJSONHasStableAttemptAssociation","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:41.8621356+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR802LivePreviewRecoveryUsesExactJobBoundPlan"}
+{"Time":"2026-11-30T13:55:41.8621356+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802LivePreviewRecoveryUsesExactJobBoundPlan","Output":"=== RUN   TestR802LivePreviewRecoveryUsesExactJobBoundPlan\n"}
+{"Time":"2026-11-30T13:55:41.8960824+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802LivePreviewRecoveryUsesExactJobBoundPlan","Output":"--- PASS: TestR802LivePreviewRecoveryUsesExactJobBoundPlan (0.03s)\n"}
+{"Time":"2026-11-30T13:55:41.896808+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR802LivePreviewRecoveryUsesExactJobBoundPlan","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:41.896808+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR802PreviewRecoveryRejectsPlanFromAnotherJob"}
+{"Time":"2026-11-30T13:55:41.896808+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802PreviewRecoveryRejectsPlanFromAnotherJob","Output":"=== RUN   TestR802PreviewRecoveryRejectsPlanFromAnotherJob\n"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR802PreviewRecoveryRejectsPlanFromAnotherJob","Output":"--- PASS: TestR802PreviewRecoveryRejectsPlanFromAnotherJob (0.03s)\n"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR802PreviewRecoveryRejectsPlanFromAnotherJob","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskStatusRefreshDue"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStatusRefreshDue","Output":"=== RUN   TestTaskStatusRefreshDue\n"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStatusRefreshDue","Output":"--- PASS: TestTaskStatusRefreshDue (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskStatusRefreshDue","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit"}
+{"Time":"2026-11-30T13:55:41.9282216+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit","Output":"=== RUN   TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit\n"}
+{"Time":"2026-11-30T13:55:41.9402157+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit","Output":"--- PASS: TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit (0.01s)\n"}
+{"Time":"2026-11-30T13:55:41.9402157+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskStatusReportsStaleHeartbeatWithoutClaimingProcessExit","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:41.9402157+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess"}
+{"Time":"2026-11-30T13:55:41.9402157+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess","Output":"=== RUN   TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess\n"}
+{"Time":"2026-11-30T13:55:41.9676586+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess","Output":"--- PASS: TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess (0.03s)\n"}
+{"Time":"2026-11-30T13:55:41.9676586+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR801RecoversTerminalReceiptWriteFailureWithoutInventingSuccess","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:41.9676586+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR801DoesNotRecoverFreshReceiptWriteFailureMarker"}
+{"Time":"2026-11-30T13:55:41.9676586+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR801DoesNotRecoverFreshReceiptWriteFailureMarker","Output":"=== RUN   TestR801DoesNotRecoverFreshReceiptWriteFailureMarker\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR801DoesNotRecoverFreshReceiptWriteFailureMarker","Output":"--- PASS: TestR801DoesNotRecoverFreshReceiptWriteFailureMarker (0.01s)\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR801DoesNotRecoverFreshReceiptWriteFailureMarker","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativeActionDenialReasonsFollowExistingPolicy"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeActionDenialReasonsFollowExistingPolicy","Output":"=== RUN   TestNativeActionDenialReasonsFollowExistingPolicy\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeActionDenialReasonsFollowExistingPolicy","Output":"--- PASS: TestNativeActionDenialReasonsFollowExistingPolicy (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativeActionDenialReasonsFollowExistingPolicy","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNativeCombosReserveDropdownHeight"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeCombosReserveDropdownHeight","Output":"=== RUN   TestNativeCombosReserveDropdownHeight\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNativeCombosReserveDropdownHeight","Output":"--- PASS: TestNativeCombosReserveDropdownHeight (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNativeCombosReserveDropdownHeight","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan","Output":"=== RUN   TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan","Output":"--- PASS: TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityMarkerUsesCustomIntervalAndVerifiedScan","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"run","Package":"automesh2024r2","Test":"TestElementQualityNativeSelectorHasEventAndLayoutBindings"}
+{"Time":"2026-11-30T13:55:41.9807062+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityNativeSelectorHasEventAndLayoutBindings","Output":"=== RUN   TestElementQualityNativeSelectorHasEventAndLayoutBindings\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestElementQualityNativeSelectorHasEventAndLayoutBindings","Output":"--- PASS: TestElementQualityNativeSelectorHasEventAndLayoutBindings (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestElementQualityNativeSelectorHasEventAndLayoutBindings","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestQualityPageFollowsOperationalOrder"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityPageFollowsOperationalOrder","Output":"=== RUN   TestQualityPageFollowsOperationalOrder\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestQualityPageFollowsOperationalOrder","Output":"--- PASS: TestQualityPageFollowsOperationalOrder (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestQualityPageFollowsOperationalOrder","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFineActionsAuditBeforeMeshGeneration"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFineActionsAuditBeforeMeshGeneration","Output":"=== RUN   TestFineActionsAuditBeforeMeshGeneration\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFineActionsAuditBeforeMeshGeneration","Output":"--- PASS: TestFineActionsAuditBeforeMeshGeneration (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFineActionsAuditBeforeMeshGeneration","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestConnectionEmphasizesAutoConnectBeforeOptionalPort"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestConnectionEmphasizesAutoConnectBeforeOptionalPort","Output":"=== RUN   TestConnectionEmphasizesAutoConnectBeforeOptionalPort\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestConnectionEmphasizesAutoConnectBeforeOptionalPort","Output":"--- PASS: TestConnectionEmphasizesAutoConnectBeforeOptionalPort (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestConnectionEmphasizesAutoConnectBeforeOptionalPort","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestHumanReadableTaskStates"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestHumanReadableTaskStates","Output":"=== RUN   TestHumanReadableTaskStates\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestHumanReadableTaskStates","Output":"--- PASS: TestHumanReadableTaskStates (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestHumanReadableTaskStates","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAllVisibleControlsFit"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAllVisibleControlsFit","Output":"=== RUN   TestAllVisibleControlsFit\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAllVisibleControlsFit","Output":"--- PASS: TestAllVisibleControlsFit (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAllVisibleControlsFit","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"run","Package":"automesh2024r2","Test":"TestCriticalTextDoesNotOverlapControls"}
+{"Time":"2026-11-30T13:55:41.9812127+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCriticalTextDoesNotOverlapControls","Output":"=== RUN   TestCriticalTextDoesNotOverlapControls\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestCriticalTextDoesNotOverlapControls","Output":"--- PASS: TestCriticalTextDoesNotOverlapControls (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestCriticalTextDoesNotOverlapControls","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestButtonsInsideHomeCard"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestButtonsInsideHomeCard","Output":"=== RUN   TestButtonsInsideHomeCard\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestButtonsInsideHomeCard","Output":"--- PASS: TestButtonsInsideHomeCard (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestButtonsInsideHomeCard","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNoSecurityControlOrAdvancedOptions"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoSecurityControlOrAdvancedOptions","Output":"=== RUN   TestNoSecurityControlOrAdvancedOptions\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNoSecurityControlOrAdvancedOptions","Output":"--- PASS: TestNoSecurityControlOrAdvancedOptions (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNoSecurityControlOrAdvancedOptions","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestThreePublicationActionsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestThreePublicationActionsDoNotOverlap","Output":"=== RUN   TestThreePublicationActionsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestThreePublicationActionsDoNotOverlap","Output":"--- PASS: TestThreePublicationActionsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestThreePublicationActionsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestNamedSelectionListAndControlsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNamedSelectionListAndControlsDoNotOverlap","Output":"=== RUN   TestNamedSelectionListAndControlsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestNamedSelectionListAndControlsDoNotOverlap","Output":"--- PASS: TestNamedSelectionListAndControlsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestNamedSelectionListAndControlsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFineRightColumnDoesNotOverlapListOrClip"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFineRightColumnDoesNotOverlapListOrClip","Output":"=== RUN   TestFineRightColumnDoesNotOverlapListOrClip\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFineRightColumnDoesNotOverlapListOrClip","Output":"--- PASS: TestFineRightColumnDoesNotOverlapListOrClip (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFineRightColumnDoesNotOverlapListOrClip","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRefreshPreservesOnlyValidNamedPreferences"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRefreshPreservesOnlyValidNamedPreferences","Output":"=== RUN   TestRefreshPreservesOnlyValidNamedPreferences\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRefreshPreservesOnlyValidNamedPreferences","Output":"--- PASS: TestRefreshPreservesOnlyValidNamedPreferences (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRefreshPreservesOnlyValidNamedPreferences","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestV105NewControlsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestV105NewControlsDoNotOverlap","Output":"=== RUN   TestV105NewControlsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestV105NewControlsDoNotOverlap","Output":"--- PASS: TestV105NewControlsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestV105NewControlsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWarningHotspotActionsDoNotOverlap"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWarningHotspotActionsDoNotOverlap","Output":"=== RUN   TestWarningHotspotActionsDoNotOverlap\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWarningHotspotActionsDoNotOverlap","Output":"--- PASS: TestWarningHotspotActionsDoNotOverlap (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWarningHotspotActionsDoNotOverlap","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDeprecatedDuplicateControlsAreSuppressed"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDeprecatedDuplicateControlsAreSuppressed","Output":"=== RUN   TestDeprecatedDuplicateControlsAreSuppressed\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDeprecatedDuplicateControlsAreSuppressed","Output":"--- PASS: TestDeprecatedDuplicateControlsAreSuppressed (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDeprecatedDuplicateControlsAreSuppressed","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWorkflowControlsBelongToTheCorrectPage"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorkflowControlsBelongToTheCorrectPage","Output":"=== RUN   TestWorkflowControlsBelongToTheCorrectPage\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorkflowControlsBelongToTheCorrectPage","Output":"--- PASS: TestWorkflowControlsBelongToTheCorrectPage (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWorkflowControlsBelongToTheCorrectPage","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestLegacyChineseNamingControlLivesInSettings"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLegacyChineseNamingControlLivesInSettings","Output":"=== RUN   TestLegacyChineseNamingControlLivesInSettings\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestLegacyChineseNamingControlLivesInSettings","Output":"--- PASS: TestLegacyChineseNamingControlLivesInSettings (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestLegacyChineseNamingControlLivesInSettings","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTaskDrawerLogHasUniqueCommandID"}
+{"Time":"2026-11-30T13:55:41.9817209+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskDrawerLogHasUniqueCommandID","Output":"=== RUN   TestTaskDrawerLogHasUniqueCommandID\n"}
+{"Time":"2026-11-30T13:55:41.9822292+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTaskDrawerLogHasUniqueCommandID","Output":"--- PASS: TestTaskDrawerLogHasUniqueCommandID (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9822292+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTaskDrawerLogHasUniqueCommandID","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9822292+08:00","Action":"run","Package":"automesh2024r2","Test":"TestDirectButtonCommandIDsAreUnique"}
+{"Time":"2026-11-30T13:55:41.9822292+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDirectButtonCommandIDsAreUnique","Output":"=== RUN   TestDirectButtonCommandIDsAreUnique\n"}
+{"Time":"2026-11-30T13:55:41.9822292+08:00","Action":"output","Package":"automesh2024r2","Test":"TestDirectButtonCommandIDsAreUnique","Output":"--- PASS: TestDirectButtonCommandIDsAreUnique (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestDirectButtonCommandIDsAreUnique","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestFinerefreshUsesScanAvailabilityNotExistingSnapshot"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinerefreshUsesScanAvailabilityNotExistingSnapshot","Output":"=== RUN   TestFinerefreshUsesScanAvailabilityNotExistingSnapshot\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestFinerefreshUsesScanAvailabilityNotExistingSnapshot","Output":"--- PASS: TestFinerefreshUsesScanAvailabilityNotExistingSnapshot (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestFinerefreshUsesScanAvailabilityNotExistingSnapshot","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize","Output":"=== RUN   TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize","Output":"--- PASS: TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR78ReadOnlyOperationsIgnoreUnrelatedReferenceSize","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR78ButtonPolicyMatchesPhasePrerequisites"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ButtonPolicyMatchesPhasePrerequisites","Output":"=== RUN   TestR78ButtonPolicyMatchesPhasePrerequisites\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ButtonPolicyMatchesPhasePrerequisites","Output":"--- PASS: TestR78ButtonPolicyMatchesPhasePrerequisites (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR78ButtonPolicyMatchesPhasePrerequisites","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR78ScrollIsBoundedByPageAndViewport"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ScrollIsBoundedByPageAndViewport","Output":"=== RUN   TestR78ScrollIsBoundedByPageAndViewport\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78ScrollIsBoundedByPageAndViewport","Output":"--- PASS: TestR78ScrollIsBoundedByPageAndViewport (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR78ScrollIsBoundedByPageAndViewport","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR78HorizontalScrollMaintainsVirtualContentWidth"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78HorizontalScrollMaintainsVirtualContentWidth","Output":"=== RUN   TestR78HorizontalScrollMaintainsVirtualContentWidth\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR78HorizontalScrollMaintainsVirtualContentWidth","Output":"--- PASS: TestR78HorizontalScrollMaintainsVirtualContentWidth (0.00s)\n"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR78HorizontalScrollMaintainsVirtualContentWidth","Elapsed":0}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR79TenMillionElementsStillMatchCurrentMarker"}
+{"Time":"2026-11-30T13:55:41.9827436+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79TenMillionElementsStillMatchCurrentMarker","Output":"=== RUN   TestR79TenMillionElementsStillMatchCurrentMarker\n"}
+{"Time":"2026-11-30T13:55:41.9983944+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79TenMillionElementsStillMatchCurrentMarker","Output":"--- PASS: TestR79TenMillionElementsStillMatchCurrentMarker (0.02s)\n"}
+{"Time":"2026-11-30T13:55:41.9983944+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR79TenMillionElementsStillMatchCurrentMarker","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:41.9983944+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR79RejectMalformedMarkerAndInvalidCounts"}
+{"Time":"2026-11-30T13:55:41.9983944+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79RejectMalformedMarkerAndInvalidCounts","Output":"=== RUN   TestR79RejectMalformedMarkerAndInvalidCounts\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79RejectMalformedMarkerAndInvalidCounts","Output":"--- PASS: TestR79RejectMalformedMarkerAndInvalidCounts (0.01s)\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR79RejectMalformedMarkerAndInvalidCounts","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR79SkewRangeValidationAndButtonGating"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79SkewRangeValidationAndButtonGating","Output":"=== RUN   TestR79SkewRangeValidationAndButtonGating\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79SkewRangeValidationAndButtonGating","Output":"--- PASS: TestR79SkewRangeValidationAndButtonGating (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR79SkewRangeValidationAndButtonGating","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR79FocusedControlScrollClampedToViewport"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79FocusedControlScrollClampedToViewport","Output":"=== RUN   TestR79FocusedControlScrollClampedToViewport\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR79FocusedControlScrollClampedToViewport","Output":"--- PASS: TestR79FocusedControlScrollClampedToViewport (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR79FocusedControlScrollClampedToViewport","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls"}
+{"Time":"2026-11-30T13:55:42.0077431+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls","Output":"=== RUN   TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls\n"}
+{"Time":"2026-11-30T13:55:42.0194045+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls","Output":"--- PASS: TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls (0.01s)\n"}
+{"Time":"2026-11-30T13:55:42.0194045+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR803ArchivedWarningManifestIgnoredOnlyWhenNoLiveQRControls","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:42.0194045+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive"}
+{"Time":"2026-11-30T13:55:42.0194045+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive","Output":"=== RUN   TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive\n"}
+{"Time":"2026-11-30T13:55:42.0235545+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive","Output":"--- PASS: TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.0235545+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR803StaleWarningManifestBlocksPublishWhenQRControlIsLive","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.0235545+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR803CurrentWarningManifestStillCountsPublishedControls"}
+{"Time":"2026-11-30T13:55:42.0235545+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803CurrentWarningManifestStillCountsPublishedControls","Output":"=== RUN   TestR803CurrentWarningManifestStillCountsPublishedControls\n"}
+{"Time":"2026-11-30T13:55:42.0332972+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803CurrentWarningManifestStillCountsPublishedControls","Output":"--- PASS: TestR803CurrentWarningManifestStillCountsPublishedControls (0.01s)\n"}
+{"Time":"2026-11-30T13:55:42.0332972+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR803CurrentWarningManifestStillCountsPublishedControls","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:42.0332972+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound"}
+{"Time":"2026-11-30T13:55:42.0332972+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound","Output":"=== RUN   TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound\n"}
+{"Time":"2026-11-30T13:55:42.0433733+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound","Output":"--- PASS: TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound (0.01s)\n"}
+{"Time":"2026-11-30T13:55:42.0433733+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR804PreviousMeshCandidateIDDoesNotBlockNextMeshRound","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:42.0433733+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget"}
+{"Time":"2026-11-30T13:55:42.0433733+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget","Output":"=== RUN   TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget\n"}
+{"Time":"2026-11-30T13:55:42.046912+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget","Output":"--- PASS: TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.046912+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR804StaleManifestCanUseFullyVerifiedLiveControlsForIncrementalBudget","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.046912+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence"}
+{"Time":"2026-11-30T13:55:42.046912+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence","Output":"=== RUN   TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence\n"}
+{"Time":"2026-11-30T13:55:42.0675424+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence","Output":"--- PASS: TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence (0.02s)\n"}
+{"Time":"2026-11-30T13:55:42.0675424+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR803ViewButtonUsesValidatedPreviewNotHTMLExistence","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:42.0675424+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted"}
+{"Time":"2026-11-30T13:55:42.0675424+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted\n"}
+{"Time":"2026-11-30T13:55:42.0680726+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/inspect"}
+{"Time":"2026-11-30T13:55:42.0680726+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/inspect","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/inspect\n"}
+{"Time":"2026-11-30T13:55:42.1051531+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/inspect","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/inspect (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.1051531+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/inspect","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.1056649+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check"}
+{"Time":"2026-11-30T13:55:42.1056649+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/quality_check\n"}
+{"Time":"2026-11-30T13:55:42.1463053+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/quality_check (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.1468645+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.1468645+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_names"}
+{"Time":"2026-11-30T13:55:42.1468645+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_names","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/publish_names\n"}
+{"Time":"2026-11-30T13:55:42.1858504+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_names","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/publish_names (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.1858504+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_names","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.1858504+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/generate_reviewed"}
+{"Time":"2026-11-30T13:55:42.1858504+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/generate_reviewed","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/generate_reviewed\n"}
+{"Time":"2026-11-30T13:55:42.2215239+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/generate_reviewed","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/generate_reviewed (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.2215239+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/generate_reviewed","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.2215239+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/diagnose"}
+{"Time":"2026-11-30T13:55:42.2215239+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/diagnose","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/diagnose\n"}
+{"Time":"2026-11-30T13:55:42.2549003+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/diagnose","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/diagnose (0.03s)\n"}
+{"Time":"2026-11-30T13:55:42.2549003+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/diagnose","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:42.2549003+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/export"}
+{"Time":"2026-11-30T13:55:42.2549003+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/export","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/export\n"}
+{"Time":"2026-11-30T13:55:42.2917553+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/export","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/export (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.2917553+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/export","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.2917553+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/set_global_size"}
+{"Time":"2026-11-30T13:55:42.2917553+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/set_global_size","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/set_global_size\n"}
+{"Time":"2026-11-30T13:55:42.3284663+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/set_global_size","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/set_global_size (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.3284663+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/set_global_size","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.3284663+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_warning"}
+{"Time":"2026-11-30T13:55:42.3284663+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_warning","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/mark_warning\n"}
+{"Time":"2026-11-30T13:55:42.3752352+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_warning","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/mark_warning (0.05s)\n"}
+{"Time":"2026-11-30T13:55:42.3752352+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_warning","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:42.3752352+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_failed"}
+{"Time":"2026-11-30T13:55:42.3752352+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_failed","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/mark_failed\n"}
+{"Time":"2026-11-30T13:55:42.4213152+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_failed","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/mark_failed (0.05s)\n"}
+{"Time":"2026-11-30T13:55:42.4213152+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_failed","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:42.4213152+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_publish"}
+{"Time":"2026-11-30T13:55:42.4213152+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_publish","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/warning_refine_publish\n"}
+{"Time":"2026-11-30T13:55:42.4649306+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_publish","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/warning_refine_publish (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.4649306+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_publish","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.4649306+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_existing_sizing"}
+{"Time":"2026-11-30T13:55:42.4649306+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_existing_sizing","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/publish_existing_sizing\n"}
+{"Time":"2026-11-30T13:55:42.5103911+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_existing_sizing","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/publish_existing_sizing (0.05s)\n"}
+{"Time":"2026-11-30T13:55:42.5103911+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/publish_existing_sizing","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:42.5103911+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check_deep"}
+{"Time":"2026-11-30T13:55:42.5103911+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check_deep","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/quality_check_deep\n"}
+{"Time":"2026-11-30T13:55:42.5592788+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check_deep","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/quality_check_deep (0.05s)\n"}
+{"Time":"2026-11-30T13:55:42.5592788+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/quality_check_deep","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:42.5592788+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_high_skew"}
+{"Time":"2026-11-30T13:55:42.5592788+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_high_skew","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/mark_high_skew\n"}
+{"Time":"2026-11-30T13:55:42.6043433+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_high_skew","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/mark_high_skew (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.6043433+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_high_skew","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.6043433+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_low_element_quality"}
+{"Time":"2026-11-30T13:55:42.6043433+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_low_element_quality","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/mark_low_element_quality\n"}
+{"Time":"2026-11-30T13:55:42.6605404+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_low_element_quality","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/mark_low_element_quality (0.06s)\n"}
+{"Time":"2026-11-30T13:55:42.6610766+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/mark_low_element_quality","Elapsed":0.06}
+{"Time":"2026-11-30T13:55:42.6610766+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/rename_auxiliary"}
+{"Time":"2026-11-30T13:55:42.6610766+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/rename_auxiliary","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/rename_auxiliary\n"}
+{"Time":"2026-11-30T13:55:42.7040602+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/rename_auxiliary","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/rename_auxiliary (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.7040602+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/rename_auxiliary","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.7040602+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_preview"}
+{"Time":"2026-11-30T13:55:42.7040602+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_preview","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/warning_refine_preview\n"}
+{"Time":"2026-11-30T13:55:42.7431862+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_preview","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/warning_refine_preview (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.7431862+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/warning_refine_preview","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.7431862+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/prepare"}
+{"Time":"2026-11-30T13:55:42.7431862+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/prepare","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/prepare\n"}
+{"Time":"2026-11-30T13:55:42.7845016+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/prepare","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/prepare (0.04s)\n"}
+{"Time":"2026-11-30T13:55:42.7845016+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/prepare","Elapsed":0.04}
+{"Time":"2026-11-30T13:55:42.7845016+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/sync_status"}
+{"Time":"2026-11-30T13:55:42.7845016+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/sync_status","Output":"=== RUN   TestEveryGUITaskCanBeSubmitted/sync_status\n"}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/sync_status","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted/sync_status (0.05s)\n"}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted/sync_status","Elapsed":0.05}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted","Output":"--- PASS: TestEveryGUITaskCanBeSubmitted (0.76s)\n"}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEveryGUITaskCanBeSubmitted","Elapsed":0.76}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"run","Package":"automesh2024r2","Test":"TestUnknownTaskStillRejectedBeforeTakingLease"}
+{"Time":"2026-11-30T13:55:42.8302996+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnknownTaskStillRejectedBeforeTakingLease","Output":"=== RUN   TestUnknownTaskStillRejectedBeforeTakingLease\n"}
+{"Time":"2026-11-30T13:55:42.8313152+08:00","Action":"output","Package":"automesh2024r2","Test":"TestUnknownTaskStillRejectedBeforeTakingLease","Output":"--- PASS: TestUnknownTaskStillRejectedBeforeTakingLease (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.8313152+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestUnknownTaskStillRejectedBeforeTakingLease","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.8313152+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWarningPlanReportGrounding"}
+{"Time":"2026-11-30T13:55:42.8313152+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWarningPlanReportGrounding","Output":"=== RUN   TestWarningPlanReportGrounding\n"}
+{"Time":"2026-11-30T13:55:42.8645298+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWarningPlanReportGrounding","Output":"--- PASS: TestWarningPlanReportGrounding (0.03s)\n"}
+{"Time":"2026-11-30T13:55:42.8645298+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWarningPlanReportGrounding","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:42.8645298+08:00","Action":"run","Package":"automesh2024r2","Test":"TestEQPlanReportShowsRealQualityOrUnknownAndBudget"}
+{"Time":"2026-11-30T13:55:42.8645298+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEQPlanReportShowsRealQualityOrUnknownAndBudget","Output":"=== RUN   TestEQPlanReportShowsRealQualityOrUnknownAndBudget\n"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"output","Package":"automesh2024r2","Test":"TestEQPlanReportShowsRealQualityOrUnknownAndBudget","Output":"--- PASS: TestEQPlanReportShowsRealQualityOrUnknownAndBudget (0.03s)\n"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestEQPlanReportShowsRealQualityOrUnknownAndBudget","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80UserSelects15Of200WithoutAutoselect"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80UserSelects15Of200WithoutAutoselect","Output":"=== RUN   TestR80UserSelects15Of200WithoutAutoselect\n"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80UserSelects15Of200WithoutAutoselect","Output":"--- PASS: TestR80UserSelects15Of200WithoutAutoselect (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80UserSelects15Of200WithoutAutoselect","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80SkewMaxRenderedAsActualNumberOrUnknown"}
+{"Time":"2026-11-30T13:55:42.895897+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80SkewMaxRenderedAsActualNumberOrUnknown","Output":"=== RUN   TestR80SkewMaxRenderedAsActualNumberOrUnknown\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80SkewMaxRenderedAsActualNumberOrUnknown","Output":"--- PASS: TestR80SkewMaxRenderedAsActualNumberOrUnknown (0.03s)\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80SkewMaxRenderedAsActualNumberOrUnknown","Elapsed":0.03}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80OverlapAndNearDuplicateReview"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80OverlapAndNearDuplicateReview","Output":"=== RUN   TestR80OverlapAndNearDuplicateReview\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80OverlapAndNearDuplicateReview","Output":"--- PASS: TestR80OverlapAndNearDuplicateReview (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80OverlapAndNearDuplicateReview","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR80PublishedControlGeometryMismatch"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80PublishedControlGeometryMismatch","Output":"=== RUN   TestR80PublishedControlGeometryMismatch\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR80PublishedControlGeometryMismatch","Output":"--- PASS: TestR80PublishedControlGeometryMismatch (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.923635+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR80PublishedControlGeometryMismatch","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9241794+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR64WarningPreviewDoesNotDependOnLastQualityCheck"}
+{"Time":"2026-11-30T13:55:42.9241794+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64WarningPreviewDoesNotDependOnLastQualityCheck","Output":"=== RUN   TestR64WarningPreviewDoesNotDependOnLastQualityCheck\n"}
+{"Time":"2026-11-30T13:55:42.9442516+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64WarningPreviewDoesNotDependOnLastQualityCheck","Output":"--- PASS: TestR64WarningPreviewDoesNotDependOnLastQualityCheck (0.02s)\n"}
+{"Time":"2026-11-30T13:55:42.9442516+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR64WarningPreviewDoesNotDependOnLastQualityCheck","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:42.9442516+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan"}
+{"Time":"2026-11-30T13:55:42.9442516+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan","Output":"=== RUN   TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan\n"}
+{"Time":"2026-11-30T13:55:42.9448193+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan","Output":"--- PASS: TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.9448193+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR64PreviewReceiptRequiresWorkerSuccessAndMatchingPlan","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9448193+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR64WarningACTStalledRemainsUnconfirmed"}
+{"Time":"2026-11-30T13:55:42.9448193+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64WarningACTStalledRemainsUnconfirmed","Output":"=== RUN   TestR64WarningACTStalledRemainsUnconfirmed\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64WarningACTStalledRemainsUnconfirmed","Output":"--- PASS: TestR64WarningACTStalledRemainsUnconfirmed (0.02s)\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR64WarningACTStalledRemainsUnconfirmed","Elapsed":0.02}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"run","Package":"automesh2024r2","Test":"TestR64R632WorkerUpgradeRecognized"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64R632WorkerUpgradeRecognized","Output":"=== RUN   TestR64R632WorkerUpgradeRecognized\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestR64R632WorkerUpgradeRecognized","Output":"--- PASS: TestR64R632WorkerUpgradeRecognized (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestR64R632WorkerUpgradeRecognized","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure","Output":"=== RUN   TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure","Output":"--- PASS: TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAutoPortRecoveryDoesNotAssumeFixedRangeOrInsecure","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAutoDiscoveryOnlyFindsLocalActiveListeners"}
+{"Time":"2026-11-30T13:55:42.9693756+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoDiscoveryOnlyFindsLocalActiveListeners","Output":"=== RUN   TestAutoDiscoveryOnlyFindsLocalActiveListeners\n"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoDiscoveryOnlyFindsLocalActiveListeners","Output":"--- PASS: TestAutoDiscoveryOnlyFindsLocalActiveListeners (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAutoDiscoveryOnlyFindsLocalActiveListeners","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"run","Package":"automesh2024r2","Test":"TestAutoDiscoveryRejectsInvalidRanges"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoDiscoveryRejectsInvalidRanges","Output":"=== RUN   TestAutoDiscoveryRejectsInvalidRanges\n"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"output","Package":"automesh2024r2","Test":"TestAutoDiscoveryRejectsInvalidRanges","Output":"--- PASS: TestAutoDiscoveryRejectsInvalidRanges (0.00s)\n"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestAutoDiscoveryRejectsInvalidRanges","Elapsed":0}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"run","Package":"automesh2024r2","Test":"TestRestoreHiddenNativeWindow"}
+{"Time":"2026-11-30T13:55:42.9709196+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRestoreHiddenNativeWindow","Output":"=== RUN   TestRestoreHiddenNativeWindow\n"}
+{"Time":"2026-11-30T13:55:43.2555063+08:00","Action":"output","Package":"automesh2024r2","Test":"TestRestoreHiddenNativeWindow","Output":"--- PASS: TestRestoreHiddenNativeWindow (0.28s)\n"}
+{"Time":"2026-11-30T13:55:43.2555063+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestRestoreHiddenNativeWindow","Elapsed":0.28}
+{"Time":"2026-11-30T13:55:43.2555063+08:00","Action":"run","Package":"automesh2024r2","Test":"TestTrayCallbackRestoresWindow"}
+{"Time":"2026-11-30T13:55:43.2555063+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTrayCallbackRestoresWindow","Output":"=== RUN   TestTrayCallbackRestoresWindow\n"}
+{"Time":"2026-11-30T13:55:43.3624572+08:00","Action":"output","Package":"automesh2024r2","Test":"TestTrayCallbackRestoresWindow","Output":"--- PASS: TestTrayCallbackRestoresWindow (0.11s)\n"}
+{"Time":"2026-11-30T13:55:43.3624572+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestTrayCallbackRestoresWindow","Elapsed":0.11}
+{"Time":"2026-11-30T13:55:43.3624572+08:00","Action":"run","Package":"automesh2024r2","Test":"TestWorkerPanicPreservesProcessAndLogs"}
+{"Time":"2026-11-30T13:55:43.3624572+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorkerPanicPreservesProcessAndLogs","Output":"=== RUN   TestWorkerPanicPreservesProcessAndLogs\n"}
+{"Time":"2026-11-30T13:55:43.3742286+08:00","Action":"output","Package":"automesh2024r2","Test":"TestWorkerPanicPreservesProcessAndLogs","Output":"--- PASS: TestWorkerPanicPreservesProcessAndLogs (0.01s)\n"}
+{"Time":"2026-11-30T13:55:43.3742286+08:00","Action":"pass","Package":"automesh2024r2","Test":"TestWorkerPanicPreservesProcessAndLogs","Elapsed":0.01}
+{"Time":"2026-11-30T13:55:43.3742286+08:00","Action":"output","Package":"automesh2024r2","Output":"PASS\n"}
+{"Time":"2026-11-30T13:55:43.69908+08:00","Action":"output","Package":"automesh2024r2","Output":"ok  \tautomesh2024r2\t5.173s\n"}
+{"Time":"2026-11-30T13:55:43.69908+08:00","Action":"pass","Package":"automesh2024r2","Elapsed":5.173}

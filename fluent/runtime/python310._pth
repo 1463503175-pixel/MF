@@ -1,0 +1,6 @@
+python310.zip
+Lib
+DLLs
+Lib/site-packages
+../worker
+import site
