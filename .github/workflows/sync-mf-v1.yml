@@ -1,0 +1,33 @@
+name: Verify and normalize MF v1.0.0 distribution
+on:
+  push:
+    paths:
+      - '.github/workflows/sync-mf-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mf-release-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download pinned release archive
+        run: |
+          curl -fL --retry 3 --max-time 180 'https://github.com/1463503175-pixel/MF/releases/download/v1.0.0/MF-Windows-x64.zip' -o "$RUNNER_TEMP/MF-Windows-x64.zip"
+          echo '0ae360c190bf72436c5e7ff0495dd93b6f2c3340ddc637858b5f3a339f35f9b5  '"$RUNNER_TEMP/MF-Windows-x64.zip" | sha256sum -c -
+      - name: Restore exact release bytes and check project syntax
+        run: |
+          python3 .github/sync_mf.py "$RUNNER_TEMP/MF-Windows-x64.zip"
+          sha256sum -c SHA256SUMS.txt
+      - name: Publish verified tree and remove temporary automation
+        run: |
+          git rm .github/sync_mf.py .github/workflows/sync-mf-v1.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "release: verify MF v1.0.0 and restore original runtime bytes"
+          git push origin HEAD:main
